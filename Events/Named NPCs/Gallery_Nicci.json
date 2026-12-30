@@ -1,0 +1,86 @@
+{
+    "name": "Gallery_Nicci",
+    "Speakers": [
+        {
+            "name": "Nicci",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "GetEventAndSetChoice", "Go back to the Gallery", "1", "Nicci",
+                "You Enter the room, a flare of power as you close the door behind you lets you know Nicci will arrive.",
+                "ChangeBG", "forest.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "StopBGM",
+                "Speaks",
+                "...",
+                "Menu",
+                    "Take a Nectar Bath",
+                    "Nursing Handjob",
+                    "Titfuck",
+                    "At her Mercy",
+                    "Go home and rethink your life choices.",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Take a Nectar Bath",
+            "theScene": [
+                "JumpToEventThenScene","Nectar Delivery","Take a nectar bath.",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Nursing Handjob",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Nicci",
+                        "ApplyStance", "Nursing", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Titfuck",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Nicci",
+                        "ApplyStance", "Titfuck", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "At her Mercy",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Nicci",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that Nicci just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Named NPCs/Gallery_Nicci: Jumped to last function"
+            ]
+        }
+    ]
+}

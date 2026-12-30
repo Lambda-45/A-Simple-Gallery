@@ -1,0 +1,48 @@
+Forest
+    Kyra? If requestet, I could make an addition to skip the dialog options
+    Gren
+    (Selena)
+    (Trisha)
+Dungeon
+    (Ancilla)
+    (Sofia)
+    (Mika)
+    (Vili)
+Mountain
+    *Harpy. Some CG stuff is only used during combat for certain stances. No victory or loss scenes use them. If someone cares, contact me about what you'd like to see
+    Bubbleslime: The slime village event alows you to back out of the menu and into the village. Leaving the village sends you to the Gallery.
+    (Jora)
+    (Kaia)
+Temple
+    *Aiko get tempted to warm up
+    (Onis)      Brothel and intro scenes
+    -(Kotone)   Too complex. Will be done last
+    -(Mioni)    Too complex. Will be done last
+Cave
+    (Amy).      Too complex. Will be done later
+    Ghost.  Quizz scene
+    (Tabitha).
+					"EventJump", "Gallery_Amy", "Amy",
+					"EventJump", "Gallery_Tabitha", "Tabitha",
+labyrinth
+    (The hellhounds)
+Capital
+    "Succubus Trio"
+
+Special
+Stella: Maybe some polish. Lewd menu does not loop. Panacea can be gotten early at cost
+    Perpetua
+    Venefica: Combat
+    Mimics
+    Dancer
+
+28.1
+* Added the ability to get to the Phantasm District and relevant descriptions depending on the time of day, although there is currently nothing to do there yet.
+
+
+* The Kunoichi Trainee now has a CG for the Blowjob stance, which is also used in one of the player victory scenes, as well as in the ending portion of Shizu's oral lesson, in addition to the aforementioned new loss scene. Art by Mistimagi.
+
+
+28.2
+
+DONE

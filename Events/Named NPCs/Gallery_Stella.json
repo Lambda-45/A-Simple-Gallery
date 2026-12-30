@@ -1,0 +1,106 @@
+{
+    "name": "Gallery_Stella",
+    "Speakers": [
+        {
+            "name": "Stella",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        
+                {
+        "NameOfScene": "EventStart",
+        "theScene": [
+            "GetEventAndSetChoice", "Go back to the Gallery", "1", "Stella",
+            "GetEventAndSetChoice", "Bag Mimic", "13", "InRoom",
+            "You Enter the room, a flare of power as you close the door behind you lets you know the Stella will arrive.",
+            "DisplayCharacters", "1", "EndLoop",
+                "ChangeImageLayer", "ImageSetDontCarryOver", "1", "BagPeerInto",
+                "CallNextSceneJumpThenReturn" ,"IfChoice", "2", "FullBody", "Show other Body",
+            "ChangeBG", "InnPlayerRoom.png",
+            "StopBGM",
+            "Speaks",
+            "...",
+            "JumpToScene", "Choice"
+        ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "GivePerkQuietly", "Gallery_Jumper",
+                "CallNextSceneJumpThenReturn" ,"IfChoice", "2", "FullBody", "Show other Body",
+                "ChangeBG", "InnPlayerRoom.png",
+                "Menu", "MaxMenuSlots", "6",
+                    "EventJump", "Bag Mimic", "ThenJumpToScene", "Something lewd...", "Lewd options",
+                    "EventJump", "Bag Mimic", "ThenJumpToScene", "TalkMenu", "Talk with her",
+                    "EventJump", "Bag Mimic", "ThenJumpToScene", "I think I'm getting addicted to this...", "Say, you might be getting addicted",
+                    "Talk about the addiction",
+                    "HideOptionOnRequirementFail", "RequiresPerk", "Gallery_Skipper", "EventJump", "Gallery_Stella", "ThenJumpToScene", "Appearance A", "Toggle Stella's appearance",
+                    "HideOptionOnRequirementFail", "InverseRequirement", "RequiresPerk", "Gallery_Skipper", "EventJump", "Gallery_Stella", "ThenJumpToScene", "Appearance B", "Toggle Stella's appearance",
+                "FinalOption", "Go home and rethink your life choices.",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Show other Body",
+            "theScene": [
+                "ChangeImageLayer", "ImageSetDontCarryOver", "1", "FullBody",
+                "GivePerkQuietly", "Gallery_Skipper"
+            ]
+        },
+        {
+            "NameOfScene": "Appearance A",
+            "theScene": [
+                "ChangeImageLayer", "ImageSetDontCarryOver", "1", "BagPeerInto",
+                "SetChoice", "2", "",
+                "RemovePerkQuietly", "Gallery_Skipper",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Appearance B",
+            "theScene": [
+                "ChangeImageLayer", "ImageSetDontCarryOver", "1", "FullBody",
+                "SetChoice", "2", "FullBody",
+                "GivePerkQuietly", "Gallery_Skipper",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Talk about the addiction",
+            "theScene": [
+                "Buying the Cure will cost money",
+                "GetEventAndSetChoice", "Bag Mimic", "8", "",
+                "JumpToEventThenScene", "Bag Mimic", "About this addiction...",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "GetEventAndSetChoice", "Bag Mimic", "13", "",
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "RemovePerkQuietly", "Gallery_Skipper",
+                "You decide that a horny Stella just isn't doing it for you now that she's here.",
+                "IfPlayerSpiritGone", "ButWhatIfHeWasNotKill?",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "ButWhatIfHeWasNotKill?",
+            "theScene":[
+                "ChangeSpiritQuietly", "1",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn",
+                "The name of this scene is from the MLG era of internet memes. It was created to resolve a bug, that was actually resolved by the \"Noop\" Scene that was added to the Bag Mimic Event",
+                "The bug was cause by \"Jump to and return\" calls, which I skipped by jumping away. That's the wrong way to do it. So the Noop Scene is to end the event and return normaly"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Named NPCs/Gallery_Stella: Jumped to last function"
+            ]
+        }
+    ]
+}

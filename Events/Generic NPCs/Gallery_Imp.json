@@ -1,0 +1,226 @@
+{
+    "name": "Gallery_Imp",
+    "Speakers": [
+        {
+            "name": "Imp",
+            "postName": "",
+            "SpeakerType": "Monster"
+        },{
+            "name": "Imp",
+            "postName": " 2",
+            "SpeakerType": "Monster"
+        },{
+            "name": "Imp",
+            "postName": " 3",
+            "SpeakerType": "Monster"
+        },{
+            "name": "Imp",
+            "postName": " 4",
+            "SpeakerType": "Monster"
+        },{
+            "name": "Imp",
+            "postName": " 5",
+            "SpeakerType": "Monster"
+        },{
+            "name": "Imp",
+            "postName": " 6",
+            "SpeakerType": "Monster"
+        },{
+            "name": "Imp",
+            "postName": " 7",
+            "SpeakerType": "Monster"
+        },{
+            "name": "Imp",
+            "postName": " 8",
+            "SpeakerType": "Monster"
+        },{
+            "name": "Imp",
+            "postName": " 9",
+            "SpeakerType": "Monster"
+        },{
+            "name": "Imp",
+            "postName": " 10",
+            "SpeakerType": "Monster"
+        },{
+            "name": "Imp",
+            "postName": " 11",
+            "SpeakerType": "Monster"
+        },{
+            "name": "Imp",
+            "postName": " 12",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "GetEventAndSetChoice", "Go back to the Gallery", "1", "Imp",
+                "You Enter the room, a flare of power as you close the door behind you lets you know the Imp will arrive.",
+                "ChangeBG", "DungeonForest.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "StopBGM",
+                "Speaks",
+                "...",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "ChangeBG", "DungeonForest.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "GivePerkQuietly", "Gallery_Jumper",
+                "Menu",
+                    "Get hired by an Imp at the brothel",
+                    "Loose to 1 Imp",
+                    "Loose to 2 Imps",
+                    "Get sucked dry at the glory hole",
+                    "Beat the Imp",
+                    "<--Go home and rethink your life choices.",
+                    "Loose to a whole group",
+                    "Sex a whole group",
+                    "Give a lot of headpats",
+                    "Get BJ during your sleep",
+                    "Cuddles all around",
+                    "Group foot play",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Give a lot of headpats",
+            "theScene": [
+                "DisplayCharacters",
+                    "1", "2", "3", "4", "5",
+                    "1", "2", "3", "4", "5",
+                    "4", "5",
+                "EndLoop",
+                "CallEventAndSceneThenReturn", "Imp Den", "Give them all head pats.",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Get BJ during your sleep",
+            "theScene": [
+                "DisplayCharacters",
+                    "1", "2", "3", "4", "5",
+                    "1", "2", "3", "4", "5",
+                    "4", "5",
+                "EndLoop",
+                "CallEventAndSceneThenReturn", "Imp Den", "SneakyBJ",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Cuddles all around",
+            "theScene": [
+                "DisplayCharacters",
+                    "1", "2", "3", "4", "5",
+                    "1", "2", "3", "4", "5",
+                    "4", "5",
+                "EndLoop",
+                "CallEventAndSceneThenReturn", "Imp Den", "Ask to cuddle with them.",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Group foot play",
+            "theScene": [
+                "DisplayCharacters",
+                    "1", "2", "3", "4", "5",
+                    "1", "2", "3", "4", "5",
+                    "4", "5",
+                "EndLoop",
+                "CallEventAndSceneThenReturn", "Imp Den", "ImpHordeFootPlay",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Get sucked dry at the glory hole",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "SetSpirit", "0",
+                "CallEventAndSceneThenReturn", "Imp Glory Hole", "Keep going...",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Get hired by an Imp at the brothel",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "ChangeBG", "BarNight.png",
+                "CallEventAndSceneThenReturn", "Cuddly Imp", "EventStart",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Loose to 1 Imp",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Imp",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Loose to 2 Imps",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Imp",
+                    "Imp",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Loose to a whole group",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "...",
+                "JumpToEventThenScene", "ImpGangbang", "EventStart",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Beat the Imp",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "...",
+                "CombatEncounter",
+                    "Imp",
+                        "ApplyStance", "Special",
+                "StartCombat",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Sex a whole group",
+            "theScene": [
+                "...",
+                "JumpToEventThenScene", "Imp Den", "Fuck the pleasure-drunk imps.",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "<--Go home and rethink your life choices.",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "You decide that a horny Imp just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "Error: Gallery/Events/Generic NPCs/Gallery_Imp: Jumped to last function"
+            ]
+        }
+    ]
+}

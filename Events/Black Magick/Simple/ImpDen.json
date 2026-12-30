@@ -1,0 +1,32 @@
+{
+    "name": "Imp Den",
+    "Addition": "Yes",
+    "EventText": [
+        {
+            "NameOfScene": "PostLewdCuddles",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "NOOP"
+            ]
+        },
+        {
+            "NameOfScene": "ImpVisitMenu",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "NOOP"
+            ]
+        },
+            {
+            "NameOfScene": "NOOP",
+            "theScene": [
+                "JumpToEventThenScene", "Gallery_Imp", "Choice"
+            ]
+            },
+        {
+            "NameOfScene": "_Gallery_Error",
+            "theScene": [
+                "Error: The Event \"Imp Den\" jumped to the last scene. Some jump call is faulty, probably a typo. The Event is also being modified by the Gallery Mod.\nYou can find the Addition at Gallery/Events/Black Magick/ImpDen"
+            ]
+        }
+    ]
+}

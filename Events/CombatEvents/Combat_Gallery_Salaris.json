@@ -1,0 +1,32 @@
+{
+    "name": "Combat_Gallery_Salaris",
+    "Speakers": [
+        {
+            "name": "Salaris",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene":"Start",
+            "theScene": [
+                "IfPlayerHasStance", "Special", "Win",
+                "|f|CallCombatEventAndScene|/|SalarisCombatEvents|/|Intro|n|"
+            ]
+        },
+        {
+            "NameOfScene":"Win",
+            "theScene":[
+                "ClearStanceFromMonsterAndPlayer", "Special",
+                "DefeatMonster"
+            ]
+        },
+        {
+            "NameOfScene":"EventBroke",
+            "theScene":[
+                "Error: Gallery/Events/CombatEvents/Combat_Gallery_Salaris: Jumped to last function"
+            ]
+        }
+    ]
+}

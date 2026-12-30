@@ -1,0 +1,166 @@
+{
+    "name": "gallery_RNG",
+    "CardType": "",
+    "CardLimit": "0",
+    "Description": "",
+    "requires": [ ""],
+
+    "Speakers": [ {
+
+        "name": "RNGesus",
+        "postName": "",
+        "SpeakerType": "?"
+
+    } ],
+    "EventText": [
+        {
+            "NameOfScene":"Start",
+            "theScene": [
+                "IfProgressEqualsOrGreater", "10", "10",
+                "IfProgressEquals", "9", "9",
+                "IfProgressEquals", "8", "8",
+                "IfProgressEquals", "7", "7",
+                "IfProgressEquals", "6", "6",
+                "IfProgressEquals", "5", "5",
+                "IfProgressEquals", "4", "4",
+                "IfProgressEquals", "3", "3",
+                "IfProgressEquals", "2", "2",
+                "IfProgressEquals", "1", "1",
+                "JumpToScene", "0"
+            ]
+        },
+
+            {
+                "NameOfScene": "10",
+                "theScene": [
+                    "SetProgress", "0",
+                        "SwapLineIf", "Random",
+                            "|f|JumpToScene|/|9|n|",
+                            "|f|JumpToScene|/|9|n|",
+                            "|f|JumpToScene|/|9|n|",
+                            "|f|JumpToScene|/|9|n|",
+                            "|f|JumpToScene|/|9|n|",
+                        "EndLoop"
+                        ]
+            },
+            {
+                "NameOfScene": "9",
+                "theScene": [
+                        "SwapLineIf", "Random",
+                            "|f|JumpToScene|/|8|n|",
+                            "|f|JumpToScene|/|8|n|",
+                            "|f|JumpToScene|/|8|n|",
+                        "EndLoop"
+                        ]
+            },
+            {
+                "NameOfScene": "8",
+                "theScene": [
+                        "SwapLineIf", "Random",
+                            "|f|JumpToScene|/|7|n|",
+                            "|f|JumpToScene|/|7|n|",
+                            "|f|JumpToScene|/|7|n|",
+                        "EndLoop"
+                        ]
+            },
+            {
+                "NameOfScene": "7",
+                "theScene": [
+                        "SwapLineIf", "Random",
+                            "|f|JumpToScene|/|6|n|",
+                            "|f|JumpToScene|/|6|n|",
+                            "|f|JumpToScene|/|8|n|",
+                            "|f|JumpToScene|/|6|n|",
+                            "|f|JumpToScene|/|6|n|",
+                        "EndLoop"
+                        ]
+            },
+            {
+                "NameOfScene": "6",
+                "theScene": [
+                        "SwapLineIf", "Random",
+                            "|f|JumpToScene|/|5|n|",
+                            "|f|JumpToScene|/|5|n|",
+                        "EndLoop"
+                        ]
+            },
+            {
+                "NameOfScene": "5",
+                "theScene": [
+                        "SwapLineIf", "Random",
+                            "|f|JumpToScene|/|4|n|",
+                            "|f|JumpToScene|/|4|n|",
+                            "|f|JumpToScene|/|2|n|",
+                            "|f|JumpToScene|/|4|n|",
+                            "|f|JumpToScene|/|4|n|",
+                        "EndLoop"
+                        ]
+            },
+            {
+                "NameOfScene": "4",
+                "theScene": [
+                        "SwapLineIf", "Random",
+                            "|f|JumpToScene|/|3|n|",
+                            "|f|JumpToScene|/|9|n|",
+                        "EndLoop"
+                        ]
+            },
+            {
+                "NameOfScene": "3",
+                "theScene": [
+                        "SwapLineIf", "Random",
+                            "|f|JumpToScene|/|2|n|",
+                            "|f|JumpToScene|/|2|n|",
+                            "|f|JumpToScene|/|4|n|",
+                            "|f|JumpToScene|/|2|n|",
+                        "EndLoop"
+                        ]
+            },
+            {
+                "NameOfScene": "2",
+                "theScene": [
+                        "SwapLineIf", "Random",
+                            "|f|JumpToScene|/|2|n|",
+                            "|f|JumpToScene|/|1|n|",
+                            "|f|JumpToScene|/|1|n|",
+                        "EndLoop"
+                        ]
+            },
+            {
+                "NameOfScene": "1",
+                "theScene": [
+                        "SwapLineIf", "Random",
+                            "|f|JumpToScene|/|0|n|",
+                            "|f|JumpToScene|/|0|n|",
+                            "|f|JumpToScene|/|1|n|",
+                            "|f|JumpToScene|/|0|n|",
+                            "|f|JumpToScene|/|0|n|",
+                            "|f|JumpToScene|/|0|n|",
+                            "|f|JumpToScene|/|1|n|",
+                            "|f|JumpToScene|/|0|n|",
+                        "EndLoop"
+                        ]
+            },
+            {
+                "NameOfScene": "0",
+                "theScene": ["ChangeProgress", "1"]
+            },
+            {
+                "NameOfScene":"_ReadMe",
+                "theScene":[
+                    "Call this between combat and the first RNG call",
+
+                    "It causes the game to remember it's location in the queue and do 1-9 RNG calls",
+                    "The call is deterministic, if run under the same circumstances, then the outcome will be the same",
+                    "This event obfuscates that, by runing a differing amount of hidden calls beforhand"
+                ]
+            },
+        {
+            "NameOfScene":"EventBroke",
+            "theScene":[
+                "Error: Gallery/Events/Gallery_RNG: Jumped to last function\n"
+            ]
+        }
+
+    ]
+}

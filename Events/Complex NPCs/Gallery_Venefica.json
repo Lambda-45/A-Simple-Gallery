@@ -1,0 +1,416 @@
+{
+    "name": "Gallery_Venefica",
+    "Speakers": [
+        {
+        "name": "Venefica",
+        "postName": "",
+        "SpeakerType": "Monster"
+        },{
+        "name": "Rosaura",
+        "postName": "",
+        "SpeakerType": "Monster"
+        }
+    ],
+    "IgnoredDebugChoices": [
+        {"1": []}
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+            "GetEventAndSetChoice", "Go back to the Gallery", "1", "Venefica",
+            "You Enter the room, a flare of power as you close the door behind you lets you know Venefica will arrive.",
+                "DisplayCharacters", "1", "EndLoop",
+                "ChangeBG", "bonbonbun.png",
+                "StopBGM",
+                "Speaks",
+                "Some scenes affect Progression. If you have a problem with that, just create a safe before viewing",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "RemovePerkQuietly", "Gallery_Skipper",
+                "DisplayCharacters","1","EndLoop",
+                "ChangeBG", "bonbonbun.png",
+                "Menu", "MaxMenuSlots", "6",
+                "Combat related things",
+                "Teasing",
+                "Paid Services and Products",
+                "Getting milked",
+                "Extended shift",
+                "FinalOption", "Go home and rethink your life choices.",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Combat related things",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "RemovePerkQuietly", "Gallery_Skipper",
+                "DisplayCharacters","1","EndLoop",
+                "ChangeBG", "bonbonbun.png",
+                "Menu", "MaxMenuSlots", "6",
+                "Sex Loss",
+                "Footjob Loss",
+                "Normal Loss",
+                "Wild Loss",
+                "",
+                "EventJump", "Gallery_Venefica", "ThenJumpToScene", "Choice", "Go back",
+                "EndLoop"
+            ]
+        },
+
+
+        {
+            "NameOfScene": "Sex loss",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                "Venefica",
+                    "ApplyStance", "Sex", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },{
+            "NameOfScene": "Footjob Loss",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                "Venefica",
+                    "ApplyStance", "Footjob", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },{
+            "NameOfScene": "Normal Loss",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                "Venefica",
+                "StartCombat",
+                "GameOver"
+            ]
+        },{
+            "NameOfScene": "Wild Loss",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                "VeneficaWild",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "CombatSpecial",
+            "theScene": [
+                "...",
+                "CombatEncounter",
+                "Venefica",
+                    "ApplyStance", "Special",
+                    "ApplyStance", "[Stance]", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "CombatEvent",
+            "theScene": [
+            "GetEventAndSetChoice", "gallery_event", "1", "Venefica",
+            "GetEventAndSetChoice", "gallery_event", "2", "EventScene",
+            "GetEventAndSetChoice", "gallery_event", "3", "PostAction",
+                "CombatEncounter",
+                "gallery_combat",
+                "StartCombat"
+            ]
+        },
+
+
+
+
+
+
+
+
+
+        {
+            "NameOfScene": "Teasing",
+            "theScene": [
+                "GivePerkQuietly", "Gallery_Jumper",
+                "GivePerkQuietly", "Gallery_Skipper",
+
+                "Menu", "MaxMenuSlots", "6", 
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "StareIntro", "Stare at her chest when you first enter",
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "CollarEvent", "Get asked about your collar", 
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "ApologyScene", "*Get cornered (naughty)", 
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "LegGrindPunishmentStart", "Ask to get cornered",
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "Touch Venefica's Bunny Ears", "*Touch Venefica's ears", 
+                "EventJump", "Gallery_Venefica", "ThenJumpToScene", "Choice", "Go back",
+                "EndLoop"
+            ]
+        },
+
+        {
+            "NameOfScene": "Paid Services and Products",
+            "theScene": [
+                "GivePerkQuietly", "Gallery_Jumper",
+                "GivePerkQuietly", "Gallery_Skipper",
+
+                "Menu", "MaxMenuSlots", "6",
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "Ask for the free sampling course.", "Go for the sampling course.",
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "Ask for the 'Mind-Melting Caramel' Special.", "Go for the 'Mind-Melting Caramel' Special.",
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "Ask for the 'Indulgent Foot Fetish Gummies' Special.", "Go for the 'Indulgent Foot Fetish Gummies' Special.",
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "Ask for the 'Passionate Choco Sweetheart Honeymoon Deluxe Box' Special.", "Go for the Honeymoon Special.", 
+                "HideOptionOnRequirementFail", "RequiresChoiceFromEvent", "'Bon Bon Bun'", "39", "Comment", "Set that you never had the Honeymoon Special",
+                "HideOptionOnRequirementFail", "InverseRequirement", "RequiresChoiceFromEvent", "'Bon Bon Bun'", "39", "Comment", "Set that you had the Honeymoon Special before",
+                "EventJump", "Gallery_Venefica", "ThenJumpToScene", "Choice", "Go back",
+
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "Ask to go through the sampler course again.", "Ask to go through the sampler course again.",
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "Ask about the 'Mind-Melting Caramel'.", "Ask about \"Mind-Melting Caramel\"",
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "Ask about the 'Indulgent Fetish Gummies'.", "Ask about \"Indulgent Foot Fetish Gummies\"",
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "Ask about the 'Passionate Choco Sweetheart Honeymoon Deluxe Box'.", "Ask about the Honeymoon Deluxe Box'.",
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "Stare at her breasts.Scene", "Pay to look at her chest",
+                "EventJump", "Gallery_Venefica", "ThenJumpToScene", "Choice", "Go back",
+                "EndLoop"
+            ]
+        },{
+                "NameOfScene": "Set that you never had the Honeymoon Special",
+                "theScene": [
+                    "GetEventAndSetChoice", "'Bon Bon Bun'", "39", "empty",
+                    "JumpToScene", "Paid Services and Products"
+                ]
+            },{
+                "NameOfScene": "Set that you had the Honeymoon Special before",
+                "theScene": [
+                    "GetEventAndSetChoice", "'Bon Bon Bun'", "39", "Comment",
+                    "JumpToScene", "Paid Services and Products"
+                ]
+            },
+
+        {
+            "NameOfScene": "Getting milked",
+            "theScene": [
+                "GivePerkQuietly", "Gallery_Jumper",
+                "GivePerkQuietly", "Gallery_Skipper",
+                "DisplayCharacters","1","EndLoop",
+                "ChangeBG", "bonbonbun.png",
+
+                "Menu", "MaxMenuSlots", "6",
+                "EventJump", "VeneficasMilkingPet", "ThenJumpToScene", "MilkingMenu", "Get milked normaly",
+                "EventJump", "VeneficasMilkingPet", "ThenJumpToScene", "MilkingTimeAfterEdging", "Get milked after 3 days",
+                "Paizuri variations",
+                "Paypet options",
+                "EventJump", "Gallery_Venefica", "ThenJumpToScene", "Choice", "Go back",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene":"Redirect",
+            "theScene": [
+                "IfChoice", 1, "Redirect", "Paizuri variations",
+                "JumpToScene", "Paypet options"
+            ]
+        },
+        {
+            "NameOfScene": "Paizuri variations",
+            "theScene": [
+            "SetChoice", "1", "Redirect",
+            "GivePerkQuietly", "Gallery_Jumper",
+            "GivePerkQuietly", "Gallery_Skipper",
+            "DisplayCharacters","1","EndLoop",
+                "ChangeImageLayer", "Base", "1", "Topless",
+                "ChangeImageLayer", "Expression", "1", "LipLick",
+            "ChangeBG", "bonbonbun.png",
+
+            "Menu", "MaxMenuSlots", "6",
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "Get a titfuck. (2500 eros.)", "Start getting a Paizuri",
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "rollingChocolate", "\"Alternating rolling\"",
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "tightPumping", "\"Pressure pump\"",
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "thrustTillyouSpurt", "\"Toying with you\"",
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "TitfuckRandomLoop", "Get a random, different Paizuri than before",
+                "EventJump", "Gallery_Venefica", "ThenJumpToScene", "Getting milked", "Go back",
+            "EndLoop"
+            ]
+        },
+        
+        {
+            "NameOfScene": "Paypet options",
+            "theScene": [
+            "SetChoice", "1", "",
+            "GivePerkQuietly", "Gallery_Jumper",
+            "GivePerkQuietly", "Gallery_Skipper",
+            "DisplayCharacters","1","EndLoop",
+            "ChangeBG", "bonbonbun.png",
+
+            "Menu", "MaxMenuSlots", "6",
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "Get Venefica to financially milk you. (10000 Eros)", "\"Normal\" financial milking",
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "FindomMilkingOffer", "Get offered the perk (does not change anything)",
+                "EventJump", "'Bon Bon Bun'", "ThenJumpToScene", "'Please make me your pay-pet... (10000 Eros)'", "Actually get turned into a Pay Pet",
+                "HideOptionOnRequirementFail", "InverseRequirement", "RequiresChoiceFromEvent", "'Bon Bon Bun'", "42", "PayPet", "Set that you are her Pay Pet",
+                "HideOptionOnRequirementFail", "RequiresChoiceFromEvent", "'Bon Bon Bun'", "42", "PayPet", "Set that you are not her Pay Pet",
+                "HideOptionOnRequirementFail", "RequiresPerk", "Venefica's Pay-Pet", "Remove the Perk",
+                "HideOptionOnRequirementFail", "InverseRequirement", "RequiresPerk", "Venefica's Pay-Pet", "Get the Perk",
+                "EventJump", "Gallery_Venefica", "ThenJumpToScene", "Getting milked", "Go back",
+            "EndLoop"
+            ]
+        },{
+                "NameOfScene": "Set that you are her Pay Pet",
+                "theScene": [
+                    "GetEventAndSetChoice", "'Bon Bon Bun'", "42", "PayPet",
+                    "JumpToScene", "Paypet options"
+                ]
+            },{
+                "NameOfScene": "Set that you are not her Pay Pet",
+                "theScene": [
+                    "GetEventAndSetChoice", "'Bon Bon Bun'", "42", "",
+                    "JumpToScene", "Paypet options"
+                ]
+            },{
+                "NameOfScene": "Remove the Perk",
+                "theScene": [
+                    "RemovePerkQuietly", "Venefica's Pay-Pet",
+                    "JumpToScene", "Paypet options"
+                ]
+            },{
+                "NameOfScene": "Get the Perk",
+                "theScene": [
+                    "GivePerkQuietly", "Venefica's Pay-Pet",
+                    "JumpToScene", "Paypet options"
+                ]
+            },
+        {
+            "NameOfScene": "Extended shift",
+            "theScene": [
+                "GivePerkQuietly", "Gallery_Jumper",
+                "RemovePerkQuietly", "Gallery_Skipper",
+                "DisplayCharacters","1","EndLoop",
+                "ChangeBG", "bonbonbun.png",
+
+                "Menu", "MaxMenuSlots", "6",
+                "EventJump", "VeneficasHomeExplore", "ThenJumpToScene", "CaughtByVenefica", "Get caught during exploration",
+                "Lewd acivities in your cell",
+                "Sniff Venefica's boots",
+                "Meet Rosaura for the first time",
+                "Let Rosaura pleasure you",
+                "EventJump", "Gallery_Venefica", "ThenJumpToScene", "Choice", "Go back",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Sniff Venefica's boots",
+            "theScene": [
+            "DisplayCharacters","EndLoop",
+            "GivePerkQuietly", "Gallery_Skipper",
+            "Menu","MaxMenuSlots","6",
+                "EventJump", "VeneficasHomeExplore", "ThenJumpToScene", "Sniff Venefica's boots.", "1st time",
+                "EventJump", "VeneficasHomeExplore", "ThenJumpToScene", "SniffRepeat", "Repeated time",
+                "EventJump", "VeneficasHomeExplore", "ThenJumpToScene", "SniffFound", "Get caught",
+                "HideOptionOnRequirementFail", "RequiresChoiceFromEvent", "VeneficasHomeExplore", "19", "BootScene", "Set that you where never caught",
+                "HideOptionOnRequirementFail", "InverseRequirement", "RequiresChoiceFromEvent", "VeneficasHomeExplore", "19", "BootScene", "Set that you where caught before",
+                "EventJump", "Gallery_Venefica", "ThenJumpToScene", "Extended shift", "Go back",
+            "EndLoop"
+            ]
+        },{
+                "NameOfScene": "Set that you where never caught",
+                "theScene": [
+                    "GetEventAndSetChoice", "VeneficasHomeExplore", "19", "",
+                    "JumpToScene", "Sniff Venefica's boots"
+                ]
+            },{
+                "NameOfScene": "Set that you where caught before",
+                "theScene": [
+                    "GetEventAndSetChoice", "VeneficasHomeExplore", "19", "BootScene",
+                    "JumpToScene", "Sniff Venefica's boots"
+                ]
+            },{
+                "NameOfScene": "Meet Rosaura for the first time",
+                "theScene": [
+                    "ChangeBG", "forest.png",
+                    "DisplayCharacters", "EndLoop",
+                    "JumpToEventThenScene", "VeneficasHomeExplore", "Go for the key."
+                ]
+            },{
+                "NameOfScene": "Let Rosaura pleasure you",
+                "theScene": [
+                    "ChangeBG", "forest.png",
+                    "DisplayCharacters","2","EndLoop",
+                    "JumpToEventThenScene", "VeneficasHomeExplore", "Let her pleasure you."
+                ]
+            },{
+                "NameOfScene": "Lewd acivities in your cell",
+                "theScene": [
+                    "DisplayCharacters","","EndLoop",
+                    "RemovePerkQuietly","Gallery_Skipper",
+                    "Menu",
+                    "EventJump", "VeneficasMilkingPet", "ThenJumpToScene", "Eat some chocolates.", "Eat lewd chocolate in your cell",
+                    "EventJump", "VeneficasMilkingPet", "ThenJumpToScene", "Masturbate.", "Masturbate in your cell",
+                    "EventJump", "VeneficasMilkingPet", "ThenJumpToScene", "VenTeaseEdgeMenu", "Get teased by Venefica in your cell",
+                    "React to Venefica entering your cell",
+                    "EventJump", "Gallery_Venefica", "ThenJumpToScene", "Extended shift", "Go back",
+                    "EndLoop"
+                ]
+            },{
+                "NameOfScene": "React to Venefica entering your cell",
+                "theScene": [
+                    "DisplayCharacters","1","EndLoop",
+                    "GivePerkQuietly","Gallery_Skipper",
+                    "Menu",
+                    "Normal",
+                    "Horny",
+                    "Very horny",
+                    "Extremly horny",
+                    "EventJump", "Gallery_Venefica", "ThenJumpToScene", "Lewd acivities in your cell", "Go back",
+                    "EndLoop"
+                ]
+            },{
+                "NameOfScene":"Normal",
+                "theScene":[      
+                    "SetArousalQuietly", "0%",
+                    "GetEventAndChangeProgress", "VeneficasMilkingPet", "-1",
+                    "JumpToEventThenScene", "VeneficasMilkingPet", "VeneficaArrives"
+                ]
+            },{
+                "NameOfScene":"Horny",
+                "theScene":[      
+                    "SetArousalQuietly", "200%",
+                    "GetEventAndChangeProgress", "VeneficasMilkingPet", "-1",
+                    "JumpToEventThenScene", "VeneficasMilkingPet", "VeneficaArrives"
+                ]
+            },{
+                "NameOfScene":"Very horny",
+                "theScene":[      
+                    "SetArousalQuietly", "300%",
+                    "GetEventAndChangeProgress", "VeneficasMilkingPet", "-1",
+                    "JumpToEventThenScene", "VeneficasMilkingPet", "VeneficaArrives"
+                ]
+            },{
+                "NameOfScene":"Extremly horny",
+                "theScene":[      
+                    "SetArousalQuietly", "600%",
+                    "GetEventAndChangeProgress", "VeneficasMilkingPet", "-1",
+                    "JumpToEventThenScene", "VeneficasMilkingPet", "VeneficaArrives"
+                ]
+            },
+
+
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that a horny Venefica just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/2/Gallery_Venefica: Jumped to last function"
+            ]
+        }
+    ]
+}

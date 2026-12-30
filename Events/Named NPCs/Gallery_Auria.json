@@ -1,0 +1,129 @@
+{
+    "name": "Gallery_Auria",
+    "Speakers": [
+        {
+            "name": "Auria",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+        "NameOfScene": "EventStart",
+        "theScene": [
+            "GivePerkQuietly", "Gallery_Jumper",
+            "GivePerkQuietly", "Gallery_Skipper",
+            "You Enter the room, a flare of power as you close the door behind you lets you know the Auria will arrive.",
+            "ChangeBG", "InnRoomLewd.png",
+            "DisplayCharacters", "1", "EndLoop",
+            "StopBGM",
+            "Speaks",
+            "...",
+            "JumpToScene", "Choice"
+        ]
+        },
+            {
+                "NameOfScene": "Return",
+                "theScene": [
+                    "IfChoice", "1", "Choice", "Choice",
+                    "IfChoice", "1", "Lewd options", "Lewd options",
+                    "IfChoice", "1", "Ask questions", "Ask questions",
+                    "Error: Gallery/Events/Named NPCs/Gallery_Auria: Event \"Return\" had no matches"
+                ]
+            },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "ChangeBG", "InnRoomLewd.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "SetChoice", "1", "Choice",
+                "Menu", "MaxMenuSlots", "6",
+                    "Lewd options",
+                    "Ask questions",
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "GloryHole", "Get a surprise Discount",
+                    "HideOptionOnRequirementFail", "InverseRequirement", "RequiresPerk", "Auria's VIP", "Get her Perk",
+                    "HideOptionOnRequirementFail", "RequiresPerk", "Auria's VIP", "Remove her Perk",
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "Gallery_Progress", "View your Progress",
+                "FinalOption", "Go home and rethink your life choices.",
+                "EndLoop"
+            ]
+        },
+            {
+                "NameOfScene": "Get her Perk",
+                "theScene": [
+                    "GivePerkQuietly", "Auria's VIP",
+                    "JumpToScene", "Choice"
+                ]
+            },
+            {
+                "NameOfScene": "Remove her Perk",
+                "theScene": [
+                    "RemovePerkQuietly", "Auria's VIP",
+                    "JumpToScene", "Choice"
+                ]
+            },
+        {
+            "NameOfScene": "Lewd options",
+            "theScene": [
+                "SetChoice", "1", "Lewd options",
+                "Menu", "MaxMenuSlots", "5",
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "Kiss - 500 Eros", "Get Kissed",
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "Handjob - 1000 Eros", "Get a Handjob",
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "Titfuck - 2500 Eros", "Get a Titfuck",
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "Puff Puff Massage - 2000 Eros", "Get Massaged in her Chest",
+                    "EventJump", "Gallery_Auria", "ThenJumpToScene", "Choice", "Go back",
+                    
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "Sex - 5000 Eros", "Have Sex with her",
+                    "Get compliments?",
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "Complimentary Compliments - 0 Eros!", "Get compliments",
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "Yes! - 1000 Eros", "Have your money drained",
+                    "EventJump", "Gallery_Auria", "ThenJumpToScene", "Choice", "Go back",
+                    
+                "EndLoop"
+            ]
+        },  {
+                "NameOfScene": "Get compliments?",
+                "theScene": [
+                    "GetEventAndSetChoice", "Golden Mimics", "6", "", 
+                    "CallEventAndSceneThenReturn", "Golden Mimics", "Complimentary Compliments - 0 Eros!",
+                    "JumpToScene", "Lewd options"
+                ]
+            },
+        {
+            "NameOfScene": "Ask questions",
+            "theScene": [
+                "SetChoice", "1", "Ask questions",
+                "Menu", "MaxMenuSlots", "6",
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "About your wares...", "Ask about her wares",
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "Shopping?", "Ask to see her wares",
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "So you don't ambush people?", "Ask for clarification about her not ambushing people",
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "Tell me about yourself?", "Ask about herself",
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "Auria {i}Nebula?{/i}", "Ask about her surname \"Nebula\"",
+                    "EventJump", "Gallery_Auria", "ThenJumpToScene", "Choice", "Go back",
+
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "Your jobs?", "Ask about her jobs",
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "What's with the tentacles?", "Ask about her tentacles",
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "Ask about her... draining your money?", "Ask about her draining money from people",
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "What does 'badatata' mean?", "Ask what 'badatata' means",
+                    "EventJump", "Golden Mimics", "ThenJumpToScene", "Introduce yourself.", "Introduce yourself to her",
+                    "EventJump", "Gallery_Auria", "ThenJumpToScene", "Choice", "Go back",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "RemovePerkQuietly", "Gallery_Skipper",
+                "You decide that a horny Auria just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Named NPCs/Gallery_Auria: Jumped to last function"
+            ]
+        }
+    ]
+}

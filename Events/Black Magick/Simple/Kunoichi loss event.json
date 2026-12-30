@@ -1,0 +1,68 @@
+{
+    "name": "Kunoichi Trainee Defeated",
+    "Addition": "Yes",
+    "EventText": [
+        {
+            "NameOfScene": "Leave.",
+            "theScene": [
+                "AppendScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "Pull out and leave.",
+            "theScene": [
+                "AppendScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "Pull out and leave. ",
+            "theScene": [
+                "AppendScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "Head on your way.",
+            "theScene": [
+                "AppendScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "Pull out and head on your way.",
+            "theScene": [
+                "AppendScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "Pull out and head on your way. ",
+            "theScene": [
+                "AppendScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "Fucked her silly",
+            "theScene": [
+                "AppendScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+            {
+            "NameOfScene": "Gallery_GoBack",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "JumpToEventThenScene", "Gallery_Kunoichi", "Choice"
+            ]
+            },
+        {
+            "NameOfScene": "_Gallery_Error",
+            "theScene": [
+                "Error: The Event \"Kunoichi Trainee Defeated\" jumped to the last scene. Some jump call is faulty, probably a typo. The Event is also being modified by the Gallery Mod.\nYou can find the Addition at Gallery/Events/Black Magick/Simple/Kunoichi loss event"
+            ]
+        }
+    ]
+}

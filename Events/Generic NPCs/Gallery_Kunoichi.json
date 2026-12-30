@@ -1,0 +1,150 @@
+{
+    "name": "Gallery_Kunoichi",
+    "Speakers": [
+        {
+            "name": "Kunoichi Trainee",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "GetEventAndSetChoice", "Go back to the Gallery", "1", "Kunoichi",
+                "You Enter the room, a flare of power as you close the door behind you lets you know the Kunoichi will arrive.",
+                "ChangeBG","templeMainHall.png",  
+                "DisplayCharacters", "1", "EndLoop",
+                "StopBGM",
+                "Speaks",
+                "...",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "ChangeBG","templeMainHall.png",  
+                "DisplayCharacters", "1", "EndLoop",
+                "Menu", "MaxMenuSlots", "5",
+                    "Lose to 1 Kunoichi",
+                    "Lose to 2 Kunoichis",
+                    "Lose to a Footjob",
+                    "Get used at the brothel",
+                    "Get hired at the brothel",
+                    "FinalOption", "Go home and rethink your life choices.",
+                    "Win Combat",
+                    "Encounter a rope trap",
+                    "Lose to the rope trap",
+                    "Have the Kunoichi get trapped in it",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Get used at the brothel",
+            "theScene": [
+                "ChangeBG", "BarNight.png",
+                "CallEventAndSceneThenReturn", "Bar Glory Hole Trainee Toy", "EventStart",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Get hired at the brothel",
+            "theScene": [
+                "ChangeBG", "BarNight.png",
+                "CallEventAndSceneThenReturn", "Submissive Kunoichi", "EventStart",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Lose to 1 Kunoichi",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Kunoichi Trainee",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Lose to 2 Kunoichis",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Kunoichi Trainee",
+                    "Kunoichi Trainee",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Lose to a Footjob",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Kunoichi Trainee",
+                        "ApplyStance", "Footjob", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+        "NameOfScene": "Win Combat",
+        "theScene": [
+            "GivePerkQuietly", "Gallery_Jumper",
+            "ChangeBGM", "music/Loss/reason.mp3",
+            "ChangeImageLayer", "Expression", "1", "LoveDrunk", "ChangeImageLayer", "Base", "1", "Blush",
+                "The kunoichi trainee lets out a scream of orgasmic pleasure underneath you as you thrust into her tight ass, but she refuses to fade away through sheer force of will as she defiantly glares over her shoulder up at you with the faintest expression of lust.",
+            "ChangeImageLayer", "Expression", "1", "HowDareYou",
+            "Speaks",
+                "D-Don't think you've won just yet, human! I-I'm still not defeated! T-There's no way I could lose to someone like you...",
+            "You start to:",
+            "Menu",
+                "EventJump", "Kunoichi Trainee Defeated", "Aproach 1",
+                "EventJump", "Kunoichi Trainee Defeated", "ThenJumpToScene", "StartEventDuo", "Aproach 2",
+                "EventJump", "Kunoichi Trainee Defeated", "ThenJumpToScene", "SexStart", "Fuck 1",
+                "EventJump", "Kunoichi Trainee Defeated", "ThenJumpToScene", "SexStartDuo", "Fuck 2",
+                "EventJump", "Kunoichi Trainee Defeated", "ThenJumpToScene", "AnalStart", "Fuck 1 Analy",
+                "EventJump", "Kunoichi Trainee Defeated", "ThenJumpToScene", "AnalStartDuo", "Fuck 2 Analy",
+            "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Encounter a rope trap",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Kunoichi Rope Trap", "EventStart",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Lose to the rope trap",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Kunoichi Rope Trap", "CaughtByTrap",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Have the Kunoichi get trapped in it",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Kunoichi Rope Trap", "TrapReversal",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that a horny Kunoichi just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Generic NPCs/Gallery_Kunoichi: Jumped to last function"
+            ]
+        }
+    ]
+}

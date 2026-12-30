@@ -1,0 +1,13 @@
+{
+    "IDname": "Harpy",
+    "Addition": "Yes",
+    "combatDialogue": [
+        {
+            "lineTrigger": "StartOfCombat",
+            "move": "",
+            "theText": [
+           "|f|CallCombatEventAndScene|/|Combat_Gallery_Harpy|/|Start|/|endloop|n|"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,51 @@
+{
+    "name": "Lava Hot Spring",
+    "Addition": "Yes",
+    "EventText": [
+        {
+            "NameOfScene": "HotSpringMenu",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "BathingMenu",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "PostSex",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "ChatMenu",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "7",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_SkipStart",
+            "theScene": [
+                "GoBackToStoredEvent"
+            ]
+        },{
+            "NameOfScene": "Gallery_GoBack",
+            "theScene": [
+                "JumpToEventThenScene", "Gallery_Nova", "Choice"
+            ]
+        },{
+            "NameOfScene": "_Gallery_Error",
+            "theScene": [
+                "Error: The Event \"Lava Hot Spring\" jumped to the last scene. Some jump call is faulty, probably a typo. The Event is also being modified by the Gallery Mod.\nYou can find the Addition at Gallery/Events/Black Magick/"
+            ]
+        }
+    ]
+}

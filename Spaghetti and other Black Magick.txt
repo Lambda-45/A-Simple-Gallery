@@ -1,0 +1,96 @@
+This textfile is for others (you), who'd like to know what tecnics I use, either to learn yourself, or to figure out a bug an update or mod causes 10 Years from now, which you'd like to fix yourself.
+I guess it could also be usefull for compatibillity
+
+[Tech] tells you about trick you (or I) can use while making your own mod.
+[Errors] tells you about errors I found during development, how you recognise them and how to fix them. This is, like above, to help you with developing your own mods.
+[Bugs] tells you about existing bugs in the mod. I try to fix them before updating the version, so you should not see much.
+[Spaghetti] is about bad practises or not as nice solutions, that could in the future cause issues. I guess you could treat it as a "things not to do" for your mod development. This is where you'll find possible incomaptibillitys, as well as information of why it's incompatable and what you'd need to patch in order to make it work with whatever update or mod broke it.
+
+Tech:
+    Menu:{
+        -You can do a direct jump to a different event and even scene of that event while having the name of the menu choice be whatever you want.
+        As a menu entry, do: "EventJump", "Event", "ThenJumpToScene", "Scene", "Name that gets displayed"
+        Obviusly replace "Event" and "Scene" with where you want to jump to.
+        "ThenJumpToScene", "Scene" is optional. without it, the first scene is chosen.
+        -You can also have multiple menus of an event whith different names jump to as single scene while not needing additional scenes that redirect the flow.
+        See the 1st entry of [Jumps] below for how. It is however not reccomended.
+        }
+    Jumps:{
+        -[NOT RECCOMENDED] A scene jump to an invalid scene will default to the last scene of the event. This is usually a "EventBroke" kind of scene, that, if done well, will tell you which event had something go wrong and what.
+        If for whatever reason you want multiple options at different places jump to the same scene, you could do that once in an Event, by doing a scene jump to a scene that does not exist. The only reason to do this is in a menu, where the name of the scene is displayed as the choice.
+        A possible application would be a trivia game where a wrong answer is suposed to always do the same thing. Instead of making a scene for each wrong answer, you can just put the 1 scene at the bottom.
+        Because it HAS to be the last scene in the JSON file, you can obviusly only do this for 1 scene per event. the scene that displays an error on a broken event will also not be able to co-exist.
+        -Remember that you can alway jump to a scene further up in the Event. You do not need to go top to bottom. Aside from the first and last scene, the order of the other scenes makes no difference to there usage. The ordering is for your convinience.
+        you can even make jumps in a loop. The only reason for making a way out of the loop is because you cold not proceed with the game beyond the event, but it is an option.
+        }
+    Modifying the Flow of an existing Event via addtion:{
+        If you want to use a slice of an Event/Scene outside of your mod (like from a vanilla Event), You have a few options depending on what the original Event is like:
+            For the start of the Slice:
+                -If you want to start at the beginnig of a scene, you can just do a "JumpToEventThenScene" and specify where with the Names of where you want to jump to.
+                -If you want to Skip a few lines of the beginning of a scene (like a check), you will also need to do a scene addition. You can look up examples of how this mod does it, but you'll basicly use:
+                "StoreCurrentEventSpotSkippingLines", "#lines to skip +1" followed by a conditional jump that only executes while viewing the slice from your mod and calls "GoBackToStoredEvent".
+                This will in effect skip past however many lines you want. Just bare in mind that the Line, which tells the game how far to jump ahead, as well as everything you prepend after it, will also need to be counted as lines to skip. In my mod, I need to increase the number by 3.
+            For the end of the Slice:
+                -If the Scene ends without a Jump or Menu, you can just use the "AppendScene" Function. Look it up in the Modding doc for how to use it. Alternatively, you can try to jump to it with "CallEventAndSceneThenReturn", which will return to where you called from and continues from there.
+                -If the Scene has a jump at the end of it, the above will not work, because it will jump away before executing your added stuff. Here you can use "PrependScene" for the scene that follows:
+                A -> B | Prepend to "B". You will need something that makes shure you only jump when you view the Slice from your mod.
+                I do this with a Perk "Gallery_Jumper" (Look at the Black Magic folder for additions that use it). Use a "IfHasPerk" to jump to an additional scene that contains what you want to add, or a jump to your Mods Event. Remember to "RemovePerkQuietly" before you are done. Otherwise you'll also jump while viewing the Scene normaly.
+                You can also use other things, like Event Progress or Choices or Key items.
+        TLDR: if you don't need to bypass jumps or menus, it's easy. Otherwise you need to do some additions, while making shure they are not executed normaly.
+        }
+
+
+
+
+Errors:
+    Jump to somewhere unexpected:{
+        If a jump to a differen scene or event, regardless of what calls for it, results in something completely different being displayed, then it tried to jump to something that does not exist.
+        If the jump is to the correct event, but last scene, then the scene's name has a typo or does not exist. The game defaults to displaying the last scene, which, if written well, is an unused scene, that tells you about a wrong jump, as well as which JSON file threw the error.
+        If the jump is to a completely different event, then the Event's name has a typo or was not made yet.
+        }
+    Summoning the wrong monster:{
+        Just like above, it's a typo. The game will, as a fallback use the last added Monster in it's stead. The misspelled Monster will always default to the same one, as long as the same mods are loaded in the same order.
+        If you have duplicates of the same monster, despite not summoning as many, as the encounter has, then you actually have the problem below.
+        }
+    Summoning too many (wrong) monsters:{
+        This is (potentially) not a typo, but rather bad syntax in your "CombatEncounter".
+        Somewhere in Pre-Combat, a function you use either has a typo, or is missing some extra info. This causes the game to interpret a function as a text, which it trys to summon as a monster, despite you not wanting that. That's why you have additional monsters.
+        I encountered this while setting up Restraints. "ApplyStance" need to be called before EACH stance of the monster:
+        "ApplyStance", "A", "ApplyStance", "B" < Yes. Stance A and B will be applied
+        "ApplyStance", "A", "B" < No. Stance A will be applied, "monster" B will be summoned. Any additional functions will count for "monster" B, which could cause additional problems
+        }
+    Part of a funtion etc. is displayed as normal dialog:{
+        This is like the above problem, but in a differen context.
+        Luckily, you can locate the problem easier. Look at the lines before the displaed ones. You either messed up the syntax here, by forgetting a mandatory function. Or, if the first faulty funtion is displayed, you had a typo in THAT specific line.
+        Double check the correct usage of the Function in the modding docs, and the capitalisation.
+        }
+
+
+Bugs:
+    Feng:{
+        -Having Feng dom you will have her take her clothes off. This is in the vanilla scene.
+        Due to how I skip things, this model change persists to your next choice in the Gallery (unless you leave Feng's options)
+        Rather than fixing that, I decided to give you the choice of taking her clothes off for the other scenes. The thing that keeps track of that gets confused, funnily enough, when you pick the dom scene, due to it changing the clothing to nude.
+        "Fixing" it would require making one extra scene, so I just leave it as is. Skipping the clothing change of the vanilla scene would also require skipping a few other things, which would alter the experience a bit.
+        }
+
+
+Spaghetti:
+    Perks:{
+        This mod has custom Perks (Skipper, Jumper), which are for moddifying the flow of vanilla scenes while viewing them with the mod. Viewing these Scenes normaly with either perk will ALSO modify the flow. In order to prevent that, the Perks get automatikly removed during use.
+        Even if this mod handles the perks with 0 bugs, and no other mod adds a perk with the same name, it is theorethicly possible to get one of these perks by accident, if another mod is bugged.
+        I haven't tested it, but giving a perk that does not exist (typo) might give you the last loaded perk. theorethicly, it could be one from this mod. This would cause the above problems.
+        The perks are invisible, added without notice and removed without it either. If you think one is present, that should not be there, going into the Gallery will remove them.
+        }
+    Scene additons{
+        For modifying the flow of vanilla events, certain scenes get prepended.
+        Another prepend from another mod could cause problems here, due to the prepended scenes jumping past a set amount of instructions. An unexpected change will cause the jump to be to a point that's too early.
+        Loading the Gallery mod first will prevent problems.
+        If the Gallery mod is loaded last, increasing the nummber of instructions that get skipped by the amount of instructions that get prepended to the same scene will also fix the issues.
+        The easiest fix would be to combine both scene additions into one file, writing the addition of the Gallery mod last. You would need to always load both mods at the same time. (Maybe merge both mods into a new mod while deactiviating the origial ones for easy switching)
+        }
+
+
+
+
+

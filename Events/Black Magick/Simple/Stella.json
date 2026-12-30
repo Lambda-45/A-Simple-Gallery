@@ -1,0 +1,116 @@
+{
+    "name": "Bag Mimic",
+    "Addition": "Yes",
+    "EventText": [
+            {
+                "NameOfScene": "AddictionProgression",
+                "theScene": [
+                    "PrependScene",
+                        "IfHasPerk", "Gallery_Jumper", "Gallery_Noop"
+                ]
+            },
+            {
+                "NameOfScene": "OralProgress",
+                "theScene": [
+                    "PrependScene",
+                        "IfHasPerk", "Gallery_Jumper", "Gallery_Noop"
+                ]
+            },
+            {
+                "NameOfScene": "BagMenu",
+                "theScene": [
+                    "PrependScene",
+                        "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+                ]
+            },
+            {
+                "NameOfScene": "BagInRoomMenu",
+                "theScene": [
+                    "PrependScene",
+                        "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+                ]
+            },
+            {
+                "NameOfScene": "PostSucc",
+                "theScene": [
+                    "PrependScene",
+                        "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+                ]
+            },{
+                "NameOfScene": "Rest of bj scene",
+                "theScene": [
+                    "PrependScene",
+                        "StoreCurrentEventSpotSkippingLines", "9",
+                        "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart1"
+                ]
+            },{
+                "NameOfScene": "Service me.",
+                "theScene": [
+                    "PrependScene",
+                        "StoreCurrentEventSpotSkippingLines", "13",
+                        "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart2"
+                ]
+            },{
+                "NameOfScene": "Kiss me senseless.",
+                "theScene": [
+                    "PrependScene",
+                        "StoreCurrentEventSpotSkippingLines", "13",
+                        "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart3"
+                ]
+            },{
+                "NameOfScene": "Charm me with magic kisses.",
+                "theScene": [
+                    "PrependScene",
+                        "StoreCurrentEventSpotSkippingLines", "13",
+                        "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart4"
+                ]
+            },
+        {
+            "NameOfScene": "Gallery_SkipStart1",
+            "theScene": [
+                "ChangeBGM", "music/Loss/Do not yarn.mp3",
+                "GoBackToStoredEvent"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_SkipStart2",
+            "theScene": [
+                "ChangeImageLayer", "Expression", "1", "SmileOpenMouth",
+                "Speaks", "Of course.♥ Just set me down on the ground.♥",
+                "GoBackToStoredEvent"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_SkipStart3",
+            "theScene": [
+                "ChangeImageLayer", "Expression", "1", "SmileOpenMouth",
+                "Speaks", "Sure.♥ Hmm, set me down on the ground.♪ And I will give you what you want, you kiss addict.♥",
+                "GoBackToStoredEvent"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_SkipStart4",
+            "theScene": [
+                "ChangeImageLayer", "Expression", "1", "SmileOpenMouth",
+                "Speaks", "Hehe.♪ Set me down then, and I will enchant you into an even more eager kiss addict.♥",
+                "GoBackToStoredEvent"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_GoBack",
+            "theScene": [
+                "JumpToEventThenScene", "Gallery_Stella", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_Noop",
+            "theScene": [""]
+        },
+        {
+            "NameOfScene": "_Gallery_Error",
+            "theScene": [
+                "Error: The Event \"Bag Mimic\" jumped to the last scene. Some jump call is faulty, probably a typo. The Event is also being modified by the Gallery Mod.\nYou can find the Addition at Gallery/Events/Black Magick/Stella"
+            ]
+        }
+    ]
+}

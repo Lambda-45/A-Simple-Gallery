@@ -1,0 +1,222 @@
+{
+    "name": "Go back to the Gallery",
+    "CardType": "Church",
+    "Speakers": [
+        {
+            "name": "gallery_combat",
+            "postName": "",
+            "SpeakerType": "Essential"
+        }
+    ],
+    "requiresEvent": [
+        {
+            "NameOfEvent": "Go back to the Gallery",
+            "Progress": "1",
+            "ChoiceNumber": "-1",
+            "Choice": ""
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "SetPostName", "",
+                "IfChoice", "1", "Minoni", "Minoni",
+                "IfChoice", "1", "Kotone", "Kotone",
+                "IfChoice", "1", "Aiko", "Aiko",
+                "IfChoice", "1", "Alraune", "Alraune",
+                "IfChoice", "1", "Bed-Chan", "Bed-Chan",
+                "IfChoice", "1", "Blue Slime", "Blue Slime",
+                "IfChoice", "1", "Bubble Slime", "Bubble Slime",
+                "IfChoice", "1", "Camilla", "Camilla",
+                "IfChoice", "1", "Elf", "Elf",
+                "IfChoice", "1", "Feng", "Feng",
+                "IfChoice", "1", "Harpy", "Harpy",
+                "IfChoice", "1", "Imp", "Imp",
+                "IfChoice", "1", "Kunoichi", "Kunoichi",
+                "IfChoice", "1", "Kyra", "Kyra",
+                "IfChoice", "1", "Lizard", "Lizard",
+                "IfChoice", "1", "Matango", "Matango",
+                "IfChoice", "1", "Minotaur", "Minotaur",
+                "IfChoice", "1", "Nicci", "Nicci",
+                "IfChoice", "1", "Shizu", "Shizu",
+                "IfChoice", "1", "Tengu", "Tengu",
+                "IfChoice", "1", "TenguHarpy", "TenguHarpy",
+                "IfChoice", "1", "Onis", "Onis",
+                "IfChoice", "1", "Ghost", "Ghost",
+                "IfChoice", "1", "Salaris", "Salaris",
+                "IfChoice", "1", "Venefica", "Venefica",
+                "IfChoice", "1", "Toxic Matango", "Toxic Matango",
+                "IfChoice", "1", "Lumiren", "Lumiren",
+                "IfChoice", "1", "Stella", "Stella",
+                "IfChoice", "1", "Silva", "Silva",
+
+                "Error: Gallery/Events/Black Magick/Gallery_GoBack; at scene EventStart:\nStored choice does not exist",
+                "SetProgress", "0"
+            ]
+        },
+        {
+            "NameOfScene": "_asdf",
+            "theScene": [
+                "IfChoice", "1", "_asdf", "_asdf",
+                "JumpToEvent", "Gallery__asdf"
+            ]
+        },
+        {
+            "NameOfScene": "Silva",
+            "theScene": [
+                "JumpToEvent", "Gallery_Silva"
+            ]
+        },
+        {
+            "NameOfScene": "Stella",
+            "theScene": [
+                "JumpToEvent", "Gallery_Stella"
+            ]
+        },
+        {
+            "NameOfScene": "Lumiren",
+            "theScene": [
+                "JumpToEvent", "Gallery_Lumiren"
+            ]
+        },
+        {
+            "NameOfScene": "Toxic Matango",
+            "theScene": [
+                "JumpToEvent", "Gallery_Toxic Matango"
+            ]
+        },
+        {
+            "NameOfScene": "Venefica",
+            "theScene": [
+                "JumpToEvent", "Gallery_Venefica"
+            ]
+        },{
+            "NameOfScene": "Salaris",
+            "theScene": [
+                "JumpToEvent", "Gallery_Salaris"
+            ]
+        },{
+            "NameOfScene": "Ghost",
+            "theScene": [
+                "JumpToEvent", "Gallery_Ghost"
+            ]
+        },{
+            "NameOfScene": "Minoni",
+            "theScene": [
+                "JumpToEvent", "Gallery_Minoni"
+            ]
+        },{
+            "NameOfScene": "Kotone",
+            "theScene": [
+                "JumpToEvent", "Gallery_Kotone"
+            ]
+        },{
+            "NameOfScene": "Aiko",
+            "theScene": [
+                "JumpToEvent", "Gallery_Aiko"
+            ]
+        },{
+            "NameOfScene": "Alraune",
+            "theScene": [
+                "JumpToEvent", "Gallery_Alraune"
+            ]
+        },{
+            "NameOfScene": "Bed-Chan",
+            "theScene": [
+                "JumpToEvent", "Gallery_Bed-Chan"
+            ]
+        },{
+            "NameOfScene": "Blue Slime",
+            "theScene": [
+                "JumpToEvent", "Gallery_Blue Slime"
+            ]
+        },{
+            "NameOfScene": "Bubble Slime",
+            "theScene": [
+                "JumpToEvent", "Gallery_Bubble Slime"
+            ]
+        },{
+            "NameOfScene": "Camilla",
+            "theScene": [
+                "JumpToEvent", "Gallery_Camilla"
+            ]
+        },{
+            "NameOfScene": "Elf",
+            "theScene": [
+                "JumpToEvent", "Gallery_Elf"
+            ]
+        },{
+            "NameOfScene": "Feng",
+            "theScene": [
+                "JumpToEvent", "Gallery_Feng"
+            ]
+        },{
+            "NameOfScene": "Harpy",
+            "theScene": [
+                "JumpToEvent", "Gallery_Harpy"
+            ]
+        },{
+            "NameOfScene": "Imp",
+            "theScene": [
+                "JumpToEvent", "Gallery_Imp"
+            ]
+        },{
+            "NameOfScene": "Kunoichi",
+            "theScene": [
+                "JumpToEvent", "Gallery_Kunoichi"
+            ]
+        },{
+            "NameOfScene": "Kyra",
+            "theScene": [
+                "JumpToEvent", "Gallery_Kyra"
+            ]
+        },{
+            "NameOfScene": "Lizard",
+            "theScene": [
+                "JumpToEvent", "Gallery_Lizard"
+            ]
+        },{
+            "NameOfScene": "Matango",
+            "theScene": [
+                "JumpToEvent", "Gallery_Matango"
+            ]
+        },{
+            "NameOfScene": "Minotaur",
+            "theScene": [
+                "JumpToEvent", "Gallery_Minotaur"
+            ]
+        },{
+            "NameOfScene": "Nicci",
+            "theScene": [
+                "JumpToEvent", "Gallery_Nicci"
+            ]
+        },{
+            "NameOfScene": "Shizu",
+            "theScene": [
+                "JumpToEvent", "Gallery_Shizu"
+            ]
+        },{
+            "NameOfScene": "Tengu",
+            "theScene": [
+                "JumpToEvent", "Gallery_Tengu"
+            ]
+        },{
+            "NameOfScene": "TenguHarpy",
+            "theScene": [
+                "JumpToEvent", "Gallery_TenguHarpy"
+            ]
+        },{
+            "NameOfScene": "Onis",
+            "theScene": [
+                "JumpToEvent", "Gallery_Onis"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Black Magick/Gallery_GoBack: Jumped to last function"
+            ]
+        }
+    ]
+}

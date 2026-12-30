@@ -1,0 +1,10 @@
+{
+    "name": "Gallery_Peace",
+    "description": "This Perk is for skipping dreams",
+
+
+    "PerkType": [ ""],
+    "EffectPower": [ "0"],
+
+    "PlayerCanPurchase": "No"
+}

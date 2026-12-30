@@ -1,0 +1,75 @@
+{
+    "name": "VeneficasHomeExplore",
+    "Addition": "Yes",
+    "EventText": [
+        {
+            "NameOfScene": "BootMenu",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack2"
+            ]
+        },
+        {
+            "NameOfScene": "PostCaptureLewds",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "BackInCellAfterLewds",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "RosauraMenu",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "Sniff Venefica's boots.",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "12",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart"
+            ]
+        },
+        {
+            "NameOfScene": "SniffRepeat",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "7",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart"
+            ]
+        },
+        
+        {
+            "NameOfScene": "Gallery_SkipStart",
+            "theScene": [
+                "GoBackToStoredEvent"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_GoBack",
+            "theScene": [
+                "JumpToEventThenScene", "Gallery_Venefica", "Extended shift"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_GoBack2",
+            "theScene": [
+                "JumpToEventThenScene", "Gallery_Venefica", "Sniff Venefica's boots"
+            ]
+        },
+        {
+            "NameOfScene": "_Gallery_Error",
+            "theScene": [
+                "Error: The Event \"VeneficasHomeExplore\" jumped to the last scene. Some jump call is faulty, probably a typo. The Event is also being modified by the Gallery Mod.\nYou can find the Addition at Gallery/Events/Black Magick/Venefica/VeneficasHomeExplore"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "IDname": "Kyra",
+    "Addition": "Yes",
+    "combatDialogue": [
+        {
+            "lineTrigger": "StartOfCombat",
+            "move": "",
+            "theText": [
+           "|f|CallCombatEventAndScene|/|Combat_Gallery_Kyra|/|Start|/|endloop|n|"
+            ]
+        }
+    ]
+}

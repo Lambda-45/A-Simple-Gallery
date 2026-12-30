@@ -1,0 +1,71 @@
+{
+    "name": "Gallery_Blue Slime",
+    "Speakers": [
+        {
+            "name": "Blue Slime",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "GetEventAndSetChoice", "Go back to the Gallery", "1", "Blue Slime",
+                "You Enter the room, a flare of power as you close the door behind you lets you know the Blue Slime will arrive.",
+                "ChangeBG", "forest.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "StopBGM",
+                "Speaks",
+                "...",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "Menu",
+                    "She uses her tits",
+                    "She uses the rest of her body",
+                    "Go home and rethink your life choices.",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "She uses her tits",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                "Blue Slime",
+                    "ApplyStance", "Titfuck", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "She uses the rest of her body",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Blue Slime",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that a horny Blue Slime just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Generic NPCs/Gallery_Blue Slime: Jumped to last function"
+            ]
+        }
+    ]
+}

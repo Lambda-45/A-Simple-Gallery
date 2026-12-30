@@ -1,0 +1,115 @@
+{
+    "name": "VeneficasMilkingPet",
+    "Addition": "Yes",
+    "EventText": [
+        {
+            "NameOfScene": "EdgedSemenPayment",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "SleepPostTease",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack2"
+            ]
+        },
+        {
+            "NameOfScene": "VenTeaseEdgeMenu",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_GoBack2"
+            ]
+        },
+        {
+            "NameOfScene": "GoToVeneficaPhase",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack2"
+            ]
+        },
+        {
+            "NameOfScene": "SemenPayment",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "MilkingMenu",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "4",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart"
+            ]
+        },
+        {
+            "NameOfScene": "CanBarelyThinkPet",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "3",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_Skip1"
+            ]
+        },
+        {
+            "NameOfScene": "CantControlSelfPet",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "3",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_Skip2"
+            ]
+        },
+        {
+            "NameOfScene": "HornyPetApproach",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "3",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_Skip5"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_SkipStart",
+            "theScene": [
+                "GoBackToStoredEvent"
+            ]
+        },{
+            "NameOfScene": "Gallery_Skip1",
+            "theScene": [
+                "ChangeFetish", "VeneficasMilkingPet", "-1",
+                "GoBackToStoredEvent"
+            ]
+        },{
+            "NameOfScene": "Gallery_Skip2",
+            "theScene": [
+                "ChangeFetish", "VeneficasMilkingPet", "-2",
+                "GoBackToStoredEvent"
+            ]
+        },{
+            "NameOfScene": "Gallery_Skip5",
+            "theScene": [
+                "ChangeFetish", "VeneficasMilkingPet", "-5",
+                "GoBackToStoredEvent"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_GoBack",
+            "theScene": [
+                "JumpToEventThenScene", "Gallery_Venefica", "Getting milked"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_GoBack2",
+            "theScene": [
+                "JumpToEventThenScene", "Gallery_Venefica", "Lewd acivities in your cell"
+            ]
+        },
+        {
+            "NameOfScene": "_Gallery_Error",
+            "theScene": [
+                "Error: The Event \"VeneficasMilkingPet\" jumped to the last scene. Some jump call is faulty, probably a typo. The Event is also being modified by the Gallery Mod.\nYou can find the Addition at Gallery/Events/Black Magick/Venefica/VeneficasMilkingPet"
+            ]
+        }
+    ]
+}

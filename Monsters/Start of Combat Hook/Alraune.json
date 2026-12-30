@@ -1,0 +1,13 @@
+{
+    "IDname": "Alraune",
+    "Addition": "Yes",
+    "combatDialogue": [
+        {
+            "lineTrigger": "StartOfCombat",
+            "move": "",
+            "theText": [
+           "|f|CallCombatEventAndScene|/|Combat_Gallery_Alraune|/|Start|/|endloop|n|"
+            ]
+        }
+    ]
+}

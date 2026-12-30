@@ -1,0 +1,10 @@
+{
+    "name": "Gallery_Skipper",
+    "description": "This Perk is for skipping comands at the start of a Scene.\nIt’s visibillity can be toggled by setting \"PlayerCanPurchase\" to No/HiddenCompletelyFromPlayer.\nIt also prevents you from getting XP for no reason whatsoever :)",
+
+
+    "PerkType": [ "NoExp"],
+    "EffectPower": [ "0"],
+
+    "PlayerCanPurchase": "No"
+}

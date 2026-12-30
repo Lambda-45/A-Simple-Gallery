@@ -1,0 +1,207 @@
+{
+    "name": "'Bon Bon Bun'",
+    "Addition": "Yes",
+    "EventText": [
+        {
+            "NameOfScene": "CustomOrders",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack2"
+            ]
+        },
+        {
+            "NameOfScene": "TalkMenuReal",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack1"
+            ]
+        },
+        {
+            "NameOfScene": "StoreMenu",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack2"
+            ]
+        },
+        {
+            "NameOfScene": "PosttiddyMenu",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack2"
+            ]
+        },
+        {
+            "NameOfScene": "PosttiddyFuckMenu",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack4"
+            ]
+        },
+        {
+            "NameOfScene": "PayPetMenu",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack4"
+            ]
+        },
+        {
+            "NameOfScene": "ContinueTitfuckAsk",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack4"
+            ]
+        },
+        {
+            "NameOfScene": "PaypetWakeUpCall",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack4"
+            ]
+        },
+        {
+            "NameOfScene": "'Let's stop here.' (Regain 20000 Eros)",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack2"
+            ]
+        },
+        {
+            "NameOfScene": "'Let's stop here.' (Regain 5000 Eros)",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack2"
+            ]
+        },
+        {
+            "NameOfScene": "Go shopping.",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack2"
+            ]
+        },
+        {
+            "NameOfScene": "StoreMenuReal",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack1"
+            ]
+        },
+        {
+            "NameOfScene": "Get a titfuck. (2500 eros.)",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "8",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_Special"
+            ]
+        },
+        {
+            "NameOfScene": "'I have zero interest in getting my finances dominated thank you very much.'",
+            "theScene": [
+                "PrependScene",
+                    "ChangeImageLayer", "Expression", "1", "Sigh",
+                    "StoreCurrentEventSpotSkippingLines", "15",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart"
+            ]
+        },
+        {
+            "NameOfScene": "'I'll pass.'",
+            "theScene": [
+                "PrependScene",
+                    "ChangeImageLayer", "Expression", "1", "Sigh",
+                    "StoreCurrentEventSpotSkippingLines", "15",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart"
+            ]
+        },
+        {
+            "NameOfScene": "FindomMilkingOffer",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "6",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart"
+            ]
+        },
+        {
+            "NameOfScene": "'I wouldn't mind trying it...'",
+            "theScene": [
+                "PrependScene",
+                    "ChangeImageLayer", "Expression", "1", "Smug",
+                    "StoreCurrentEventSpotSkippingLines", "12",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart"
+            ]
+        },
+        {
+            "NameOfScene": "'I want you to milk my money and semen...'",
+            "theScene": [
+                "PrependScene",
+                    "ChangeImageLayer", "Expression", "1", "Smug",
+                    "StoreCurrentEventSpotSkippingLines", "12",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart"
+            ]
+    },
+    {
+            "NameOfScene": "Get Venefica to financially milk you. (10000 Eros)",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "10",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart"
+            ]
+        },
+        {
+            "NameOfScene": "'Please make me your pay-pet... (10000 Eros)'",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "8",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart"
+            ]
+        },
+        {
+            "NameOfScene": "Stare at her breasts.Scene",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "11",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_SkipStart",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Skipper",
+                "GoBackToStoredEvent"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_Special",
+            "theScene": [
+                "ChangeFetish", "VeneficasFindom", "-5",
+                "GoBackToStoredEvent"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_GoBack1",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "JumpToEventThenScene", "Gallery_Venefica", "Teasing"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_GoBack2",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "JumpToEventThenScene", "Gallery_Venefica", "Paid Services and Products"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_GoBack4",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "JumpToEventThenScene", "Gallery_Venefica", "Redirect"
+            ]
+        },
+        {
+            "NameOfScene": "_Gallery_Error",
+            "theScene": [
+                "Error: The Event \"'Bon Bon Bun'\" jumped to the last scene. Some jump call is faulty, probably a typo. The Event is also being modified by the Gallery Mod.\nYou can find the Addition at Gallery/Events/Black Magick/Venefica/Venefica"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "name": "Combat_Gallery_Elf",
+    "Speakers": [
+        {
+            "name": "Elf",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene":"Start",
+            "theScene": [
+                "IfPlayerHasStance", "Special", "win"
+            ]
+        },
+        {
+            "NameOfScene":"win",
+            "theScene":[
+                "ClearStanceFromMonsterAndPlayer", "Special",
+                "DefeatMonster"
+            ]
+        },
+        {
+            "NameOfScene":"EventBroke",
+            "theScene":[
+                "Error: Gallery/Events/CombatEvents/Combat_Gallery_Elf: Jumped to last function"
+            ]
+        }
+    ]
+}

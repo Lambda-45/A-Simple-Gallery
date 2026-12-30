@@ -1,0 +1,35 @@
+{
+    "name": "Go to your room.",
+    "Addition": "Yes",
+    "EventText": [
+        {
+            "NameOfScene": "StellaSleepInvitationChance",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Peace", "Sleeping"
+            ]
+        },
+        {
+            "NameOfScene": "Sleeping",
+            "theScene": [
+            "PrependScene",
+                "IfHasPerk", "Gallery_Quiet", "Gallery_Disabled Dream"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_Disabled Dream",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "SleepPlayer", "DelayNotifications",
+                "You sleep quietly.",
+                "JumpToScene", "RoomMenu"
+            ]
+        },
+        {
+            "NameOfScene": "_Gallery_Error",
+            "theScene": [
+                "Error: The Event \"Go to your room.\" jumped to the last scene. Some jump call is faulty, probably a typo. The Event is also being modified by the Gallery Mod.\nYou can find the Addition at Gallery/Events/Black Magick/Simple/Your Bed"
+            ]
+        }
+    ]
+}

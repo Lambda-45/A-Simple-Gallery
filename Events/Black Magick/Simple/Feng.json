@@ -1,0 +1,56 @@
+{
+    "name": "Feng's Room",
+    "Addition": "Yes",
+    "EventText": [
+        {
+            "NameOfScene": "Head pat.",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "9",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart"
+                ]
+        },
+        {
+            "NameOfScene": "Gallery_SkipStart",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Skipper",
+                "GoBackToStoredEvent"
+                ]
+        },
+        {
+            "NameOfScene": "SexMenu",
+            "theScene": [
+            "PrependScene",
+                "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "FengRoomMenu",
+            "theScene": [
+            "PrependScene",
+                "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "SnoozeRoll",
+            "theScene": [
+            "PrependScene",
+                "SetChoice", "17", "",
+                "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+            {
+            "NameOfScene": "Gallery_GoBack",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "JumpToEventThenScene", "Gallery_Feng", "Choice"
+            ]
+            },
+        {
+            "NameOfScene": "_Gallery_Error",
+            "theScene": [
+                "Error: The Event \"Feng's Room\" jumped to the last scene. Some jump call is faulty, probably a typo. The Event is also being modified by the Gallery Mod.\nYou can find the Addition at Gallery/Events/Black Magick/Simple/Feng"
+            ]
+        }
+    ]
+}

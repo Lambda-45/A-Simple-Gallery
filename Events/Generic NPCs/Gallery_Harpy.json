@@ -1,0 +1,95 @@
+{
+    "name": "Gallery_Harpy",
+    "Speakers": [
+        {
+            "name": "Harpy",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "GetEventAndSetChoice", "Go back to the Gallery", "1", "Harpy",
+                "You Enter the room, a flare of power as you close the door behind you lets you know the Harpy will arrive.",
+                "ChangeBG", "mountain.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "StopBGM",
+                "Speaks",
+                "...",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+            "ChangeBG", "mountain.png",
+            "DisplayCharacters", "1", "EndLoop",
+                "Menu",
+                    "Loose to 1 Harpy",
+                    "Loose to more Harpys",
+                    "Fuck a Harpy",
+                    "Get hired by a Harpy at the brothel",
+                    "Go home and rethink your life choices.",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Get hired by a Harpy at the brothel",
+            "theScene": [
+                "ChangeBG", "BarNight.png",
+                "CallEventAndSceneThenReturn", "Playful Harpy", "EventStart",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Loose to 1 Harpy",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Harpy",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Loose to more Harpys",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Harpy",
+                    "Harpy",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Fuck a Harpy",
+            "theScene": [
+                "...",
+                "CombatEncounter",
+                    "Harpy",
+                        "ApplyStance", "Special",
+                        "ApplyStance", "Sex", "Restrainer",
+                "StartCombat",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that a horny Harpy just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Generic NPCs/Gallery_Harpy: Jumped to last function"
+            ]
+        }
+    ]
+}

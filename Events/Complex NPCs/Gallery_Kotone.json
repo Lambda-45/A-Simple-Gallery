@@ -1,0 +1,91 @@
+{
+  "name": "Gallery_Kotone",
+  "Speakers": [
+    {
+      "name": "Kotone",
+      "postName": "",
+      "SpeakerType": "Monster"
+    }
+  ],
+  "EventText": [
+    {
+      "NameOfScene": "EventStart",
+      "theScene": [
+      "GetEventAndSetChoice", "Go back to the Gallery", "1", "Kotone",
+      "You Enter the room, a flare of power as you close the door behind you lets you know Kotone will arrive.",
+        "DisplayCharacters",
+        "1",
+        "EndLoop",
+        "StopBGM",
+        "Speaks",
+          "...",
+        "JumpToScene", "Choice"
+      ]
+    },
+    {
+      "NameOfScene": "Choice",
+      "theScene": [
+        "Menu", "MaxMenuSlots", "6",
+
+          "Check Progress",
+          "FinalOption", "Go home and rethink your life choices.",
+        "EndLoop"
+      ]
+    },
+    {
+      "NameOfScene": "eventJump",
+      "theScene": [
+        "CallEventAndSceneThenReturn", "Event", "Scene",
+        "JumpToScene", "Choice"
+      ]
+    },
+    {
+      "NameOfScene": "eventJump",
+      "theScene": [
+        "CallEventAndSceneThenReturn", "Event", "Scene",
+        "JumpToScene", "Choice"
+      ]
+    },
+    {
+      "NameOfScene": "eventJump",
+      "theScene": [
+        "CallEventAndSceneThenReturn", "Event", "Scene",
+        "JumpToScene", "Choice"
+      ]
+    },
+    {
+      "NameOfScene": "Go home and rethink your life choices.",
+      "theScene": [
+        "You decide that Kotone just isn't doing it for you now that she's here.",
+        "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+      ]
+    },
+
+    {
+      "NameOfScene": "Check progress",
+      "theScene": [
+        "Current progress:[ProgressDisplay]",
+        "Menu", "MaxMenuSlots", "6",
+          "Option",
+          "FinalOption", "Go back",
+        "EndLoop"
+      ]
+    },
+      {
+        "NameOfScene": "Option",
+        "theScene": [
+          "",
+
+          "JumpToScene", "Check progress"
+        ]
+      },
+
+
+    {
+      "NameOfScene": "EventBroke",
+      "theScene": [
+        "Error: Gallery/Events/2/Gallery_Kotone: Jumped to last function"
+      ]
+    }
+  ]
+}

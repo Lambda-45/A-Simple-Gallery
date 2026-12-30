@@ -1,0 +1,32 @@
+{
+  "name": "EnteringChurch",
+  "Addition": "Yes",
+  "Speakers": [
+      {
+          "name": "",
+          "postName": "",
+          "SpeakerType": ""
+      }
+  ],
+  "EventText": [
+      {
+        "NameOfScene": "EnteringArea",
+        "theScene": [
+            "PrependScene",
+                "JumpToEvent", "Gallery_GoBack"
+        ]
+      },
+      {
+        "NameOfScene": "Gallery_GoBack",
+        "theScene": [
+          "JumpToEvent", "Gallery_GoBack"
+        ]
+      },
+      {
+        "NameOfScene": "Gallery_Error",
+        "theScene": [
+          "Error: The Event \"\" jumped to the last scene. Some jump call is faulty, probably a typo. The Event is also being modified by the Gallery Mod.\nYou can find the Addition at Gallery/Events/Black Magick/"
+        ]
+      }
+  ]
+}

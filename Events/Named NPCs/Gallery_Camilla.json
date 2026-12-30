@@ -1,0 +1,132 @@
+{
+    "name": "Gallery_Camilla",
+    "Speakers": [
+        {
+            "name": "Camilla",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "GetEventAndSetChoice", "Go back to the Gallery", "1", "Camilla",
+                "You Enter the room, a flare of power as you close the door behind you lets you know Camilla will arrive.",
+                "ChangeBG", "dungeon.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "StopBGM",
+                "Speaks",
+                "...",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "Menu",
+                    "Meet as a Stranger",
+                    "Meet after annoying her",
+                    "Meet while she's sorry",
+                    "Meet normaly",
+                    "HideOptionOnRequirementFail", "RequiresChoiceFromEvent", "Spider's Lair", "1", "YouWantThis","\"Forget I like to be tied up\"",
+                    "HideOptionOnRequirementFail", "InverseRequirement", "RequiresChoiceFromEvent", "Spider's Lair", "1", "YouWantThis","\"Remember, I like to be tied up\"",
+                    "FinalOption", "Go home and rethink your life choices.",
+                    "Orgasm Denial",
+                    "Titfuck loss",
+                    "Sex loss",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "\"Forget I like to be tied up\"",
+            "theScene": [
+                "GetEventAndSetChoice", "Spider's Lair", "1", "",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "\"Remember, I like to be tied up\"",
+            "theScene": [
+                "GetEventAndSetChoice", "Spider's Lair", "1", "YouWantThis",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Meet as a Stranger",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Spider's Lair", "First Meeting",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Meet after annoying her",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Spider's Lair", "Annoyed Meeting",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Meet while she's sorry",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Spider's Lair", "Sorry Meeting",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Meet normaly",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Spider's Lair", "Meeting Again",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Orgasm Denial",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Camilla",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Titfuck loss",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Camilla",
+                        "ApplyStance", "Titfuck", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Sex loss",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Camilla",
+                        "ApplyStance", "Sex", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that a horny Camilla just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Named NPCs/Gallery_Camilla: Jumped to last function"
+            ]
+        }
+    ]
+}

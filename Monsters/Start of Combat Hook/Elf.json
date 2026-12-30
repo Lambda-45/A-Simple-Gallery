@@ -1,0 +1,13 @@
+{
+    "IDname": "Elf",
+    "Addition": "Yes",
+    "combatDialogue": [
+        {
+            "lineTrigger": "StartOfCombat",
+            "move": "",
+            "theText": [
+           "|f|CallCombatEventAndScene|/|Combat_Gallery_Elf|/|Start|/|endloop|n|"
+            ]
+        }
+    ]
+}

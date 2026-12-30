@@ -1,0 +1,101 @@
+{
+    "name": "Gallery_Bubble Slime",
+    "Speakers": [
+        {
+            "name": "Bubble Slime",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "GetEventAndSetChoice", "Go back to the Gallery", "1", "Bubble Slime",
+                "You Enter the room, a flare of power as you close the door behind you lets you know the Bubble Slime will arrive.",
+                "ChangeBG", "mountain.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "StopBGM",
+                "Speaks",
+                "...",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "ChangeBG", "mountain.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "Menu", "MaxMenuSlots", "3",
+                    "Lose",
+                    "Win",
+                    "Bathe in her",
+                    "FinalOption", "Go home and rethink your life choices.",
+                    "Brothel scene",
+                    "Visit her while she sleeps",
+                    "Propose to have sex with her",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Brothel scene",
+            "theScene": [
+                "ChangeBG", "BarNight.png",
+                "CallEventAndSceneThenReturn", "Double Bubble Sandwich", "EventStart",
+                "JumpToScene", "Choice", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "Lose",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Bubble Slime",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Win",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Bubble Slime Defeated", "EventStart",
+                "JumpToScene", "Choice" 
+            ]
+        },
+        {
+            "NameOfScene": "Bathe in her",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Fizzy Spring", "Bathe in her pool.",
+                "JumpToScene", "Choice" 
+            ]
+        },{
+            "NameOfScene": "Visit her while she sleeps",
+            "theScene": [
+                "ChangeBG", "Lake.png",
+                "CallEventAndSceneThenReturn", "AmbrosiaOrchard", "SexSleepIntro",
+                "JumpToScene", "Choice" 
+            ]
+        },{
+            "NameOfScene": "Propose to have sex with her",
+            "theScene": [
+                "ChangeBG", "Lake.png",
+                "CallEventAndSceneThenReturn", "AmbrosiaOrchard", "Sex!",
+                "JumpToScene", "Choice" 
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that a horny Bubble Slime just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Generic NPCs/Gallery_Bubble Slime: Jumped to last function"
+            ]
+        }
+    ]
+}

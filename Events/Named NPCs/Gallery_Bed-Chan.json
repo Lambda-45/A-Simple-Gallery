@@ -1,0 +1,74 @@
+{
+    "name": "Gallery_Bed-Chan",
+    "Speakers": [
+        {
+            "name": "Bed-Chan",
+            "postName": "",
+            "SpeakerType": "Monster"
+        },{
+            "name": "Aiko",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "GetEventAndSetChoice", "Go back to the Gallery", "1", "Bed-Chan",
+                "You Enter the room, a flare of power as you close the door behind you lets you know Mimi and Aiko will arrive.",
+                "ChangeBG", "templeBlue.png",
+                "DisplayCharacters", "2", "1", "EndLoop",
+                "StopBGM",
+                "Speaks",
+                "Heh... If you want to involve me, I'll be over there... Watching whatever you decide to do",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "ChangeBG", "templeBlue.png",
+                "GetEventAndSetChoice", "Bed Mimic", "7", "Equals",
+                "GivePerkQuietly", "Gallery_Jumper",
+                "DisplayCharacters", "2", "EndLoop",
+
+                "Menu", "MaxMenuSlots", "4",
+                    "Rest in an unassuming bed",
+                    "EventJump", "Bed Mimic", "ThenJumpToScene", "Cuddle with Aiko.", "Have a cuddle session with Aiko",
+                    "EventJump", "Bed Mimic", "ThenJumpToScene", "Cuddle with Aiko and Bed-Chan.", "Have a cuddle session with both of them",
+                    "EventJump", "Bed Mimic", "ThenJumpToScene", "Threesome with Bed-Chan?", "Have sex with both of them",
+
+                    "EventJump", "Bed Mimic", "ThenJumpToScene", "Fuck the curvy woman.", "Have sex with Aiko",
+                    "EventJump", "Bed Mimic", "ThenJumpToScene", "Anal sex.", "Have anal sex with Aiko",
+                    "EventJump", "Bed Mimic", "ThenJumpToScene", "Titfuck.", "Aiko titfucks you",
+                    "EventJump", "Bed Mimic", "ThenJumpToScene", "Melt me with pleasure.", "Aiko melts you with plesure",
+                    "FinalOption", "Go home and rethink your life choices.",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Rest in an unassuming bed",
+            "theScene": [
+                "DisplayCharacters", "1", "EndLoop",
+                "ChangeImageLayer", "Base","1", "Bed",  "ChangeImageLayer", "Expression","1", "", "ChangeImageLayer", "Face","1", "",
+                "CallEventAndSceneThenReturn", "Bed Mimic", "Resting in the cozy bed.",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "You decide that a horny Mimi just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+        "NameOfScene": "EventBroke",
+        "theScene": [
+            "Error: Gallery/Events/Named NPCs/Gallery_Bed-Chan: Jumped to last function"
+        ]
+        }
+    ]
+}

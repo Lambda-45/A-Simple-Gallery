@@ -1,0 +1,131 @@
+{
+    "name": "Gallery_Elf",
+    "Speakers": [
+        {
+            "name": "Elf",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "GetEventAndSetChoice", "Go back to the Gallery", "1", "Elf",
+                "You Enter the room, a flare of power as you close the door behind you lets you know the Elf will arrive.",
+                "ChangeBG", "forest.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "StopBGM",
+                "Speaks",
+                "...",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "ChangeBG", "forest.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "Menu", "MaxMenuSlots", "4",
+                    "You fuck her",
+                    "You fuck her analy",
+                    "You make out with her",
+                    "You make her climax without contact",
+
+                    "She fucks you",
+                    "She has some foreplay first",
+                    "She fucks you with another elf",
+                    "FinalOption", "Go home and rethink your life choices.",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "She fucks you",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                "Elf",
+                    "ApplyStance", "Sex", "Restrainer",
+                "StartCombat"
+            ]
+        },
+        {
+            "NameOfScene": "She has some foreplay first",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                "Elf",
+                "StartCombat"
+            ]
+        },
+        {
+            "NameOfScene": "She fucks you with another elf",
+            "theScene": [
+                "JumpToLossEvent", "ElvenThreesome",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "You fuck her",
+            "theScene": [
+                "...",
+                "CombatEncounter",
+                "Elf",
+                    "ApplyStance", "Special",
+                    "ApplyStance", "Sex", "Restrainer",
+                "StartCombat",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "You fuck her analy",
+            "theScene": [
+                "...",
+                "CombatEncounter",
+                "Elf",
+                    "ApplyStance", "Special",
+                    "ApplyStance", "Anal", "Restrainer",
+                "StartCombat",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "You make out with her",
+            "theScene": [
+                "...",
+                "CombatEncounter",
+                "Elf",
+                    "ApplyStance", "Special",
+                    "ApplyStance", "Making Out", "Restrainer",
+                "StartCombat",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "You make her climax without contact",
+            "theScene": [
+                "...",
+                "CombatEncounter",
+                "Elf",
+                    "ApplyStance", "Special",
+                "StartCombat",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that a horny Elf just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Generic NPCs/Gallery_Elf: Jumped to last function"
+            ]
+        }
+    ]
+}

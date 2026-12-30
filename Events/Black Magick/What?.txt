@@ -1,0 +1,6 @@
+The JSONs here modify vanilla events (event additions)
+
+They are the most likely candidate for Bugs in non Mod content that only exist while modded.
+
+Some files modify an existing event by "prepending" an existing scene. Prepend means adding to the beginning. The point of those additions is to skip a beginning part of the Scene, if it's acecced by the Mod.
+This is done via the "StoreCurrentEventSpotSkippingLines" command. You can read more about it in the Spaghetti and other Black Magick.txt file.

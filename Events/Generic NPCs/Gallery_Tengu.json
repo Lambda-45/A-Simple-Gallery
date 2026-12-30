@@ -1,0 +1,138 @@
+{
+    "name": "Gallery_Tengu",
+    "Speakers": [
+        {
+            "name": "Tengu",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "GetEventAndSetChoice", "Go back to the Gallery", "1", "Tengu",
+                "You Enter the room, a flare of power as you close the door behind you lets you know the Tengu will arrive.",
+                "ChangeBG","templeMainHall.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "StopBGM",
+                "Speaks",
+                "...",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "ChangeBG","templeMainHall.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "Menu", "MaxMenuSlots", "4",
+                    "Pussy worship",
+                    "Ass worship",
+                    "Start of tranced worship",
+                    "EventJump", "TenguCombatEvents", "ThenJumpToScene","INSTANT LOSS SCENE","She just dominates you",
+
+                    "FinalOption", "Go home and rethink your life choices.",
+
+                    "Lose normaly",
+                    "Lose with her on your face",
+                    "She tries to melt your mind",
+                    "She ties you up for some fun",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Lose normaly",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Tengu",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Lose with her on your face",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Tengu",
+                        "ApplyStance", "Face Sit", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "She tries to melt your mind",
+            "theScene": [
+                "GetEventAndSetChoice", "gallery_event", "1", "Tengu",
+                "GetEventAndSetChoice", "gallery_event", "2", "Instant loss?",
+                "GetEventAndSetChoice", "gallery_event", "3", "Gallery_Tengu",
+                "CombatEncounter",
+                    "gallery_combat",
+                "StartCombat",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "She ties you up for some fun",
+            "theScene": [
+                "GetEventAndSetChoice", "gallery_event", "1", "Tengu",
+                "GetEventAndSetChoice", "gallery_event", "2", "Restrained Lovemaking",
+                "GetEventAndSetChoice", "gallery_event", "3", "Gallery_Tengu",
+                "CombatEncounter",
+                    "gallery_combat",
+                "StartCombat",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Pussy worship",
+            "theScene": [
+                "GetEventAndSetChoice", "gallery_event", "1", "Tengu",
+                "GetEventAndSetChoice", "gallery_event", "2", "Sex fetish mmW",
+                "GetEventAndSetChoice", "gallery_event", "3", "Gallery_Tengu",
+                "CombatEncounter",
+                    "gallery_combat",
+                "StartCombat"
+            ]
+        },
+        {
+            "NameOfScene": "Ass worship",
+            "theScene": [
+                "GetEventAndSetChoice", "gallery_event", "1", "Tengu",
+                "GetEventAndSetChoice", "gallery_event", "2", "Ass fetish mmW",
+                "GetEventAndSetChoice", "gallery_event", "3", "Gallery_Tengu",
+                "CombatEncounter",
+                    "gallery_combat",
+                "StartCombat"
+            ]
+        },
+        {
+            "NameOfScene": "Start of tranced worship",
+            "theScene": [
+                "GetEventAndSetChoice", "gallery_event", "1", "Tengu",
+                "GetEventAndSetChoice", "gallery_event", "2", "Half way hypnotized",
+                "GetEventAndSetChoice", "gallery_event", "3", "Gallery_Tengu",
+                "CombatEncounter",
+                    "gallery_combat",
+                "StartCombat"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that a horny Tengu just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Generic NPCs/Gallery_Tengu: Jumped to last function"
+            ]
+        }
+    ]
+}

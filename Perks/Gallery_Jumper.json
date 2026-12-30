@@ -1,0 +1,9 @@
+{
+    "name": "Gallery_Jumper",
+    "description": "This Perk is for returning to the Gallery after an event is done that would jump to somewhere else.\nIt’s visibillity can be toggled by setting \"PlayerCanPurchase\" to No/HiddenCompletelyFromPlayer.\nIt also prevents you from getting XP for no reason whatsoever :)",
+
+    "PerkType": [ "NoExp"],
+    "EffectPower": [ "0"],
+
+    "PlayerCanPurchase": "No"
+}

@@ -1,0 +1,95 @@
+{
+    "name": "Gallery_[Monster]",
+    "Speakers": [
+        {
+            "name": "[Monster]",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+        "NameOfScene": "EventStart",
+        "theScene": [
+        "GetEventAndSetChoice", "Go back to the Gallery", "1", "",
+        "You Enter the room, a flare of power as you close the door behind you lets you know the [Monster] will arrive.",
+            "ChangeBG", "",
+            "DisplayCharacters", "1", "EndLoop",
+            "StopBGM",
+            "Speaks",
+            "...",
+            "JumpToScene", "Choice"
+        ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "ChangeBG", "",
+                "DisplayCharacters", "1", "EndLoop",
+                "Menu", "MaxMenuSlots", "6",
+                    "EventJump", "event", "ThenJumpToScene", "scene", "text",
+                    "scene",
+                    "CombatLoss",
+                    "CombatSpecial",
+                    "CombatEvent",
+                "FinalOption", "Go home and rethink your life choices.",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "scene",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Event", "Scene",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "CombatLoss",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "[Monster]",
+                        "ApplyStance", "[Stance]", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "CombatSpecial",
+            "theScene": [
+                "...",
+                "CombatEncounter",
+                    "[Monster]",
+                        "ApplyStance", "Special",
+                        "ApplyStance", "[Stance]", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "CombatEvent",
+            "theScene": [
+                "GetEventAndSetChoice", "gallery_event", "1", "Monster_ID",
+                "GetEventAndSetChoice", "gallery_event", "2", "EventScene",
+                "GetEventAndSetChoice", "gallery_event", "3", "PostAction",
+                "CombatEncounter",
+                    "gallery_combat",
+                "StartCombat"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that a horny [Monster] just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Named NPCs/Gallery_[Monster]: Jumped to last function"
+            ]
+        }
+    ]
+}

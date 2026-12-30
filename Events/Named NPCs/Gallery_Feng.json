@@ -1,0 +1,187 @@
+{
+    "name": "Gallery_Feng",
+    "Speakers": [
+        {
+            "name": "Feng",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "GetEventAndSetChoice", "Go back to the Gallery", "1", "Feng",
+                "You Enter the room, a flare of power as you close the door behind you lets you know Feng will arrive.",
+                "ChangeBG", "templeRed.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "SetProgress", "0",
+                "StopBGM",
+                "Speaks",
+                "...",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "GivePerkQuietly", "Gallery_Jumper",
+                "ChangeBG", "templeRed.png",
+                "Menu", "MaxMenuSlots", "4",
+                    "Fuck her.",
+                    "Head pat her",
+                    "EventJump", "Feng's Room", "ThenJumpToScene", "Cuddles!", "Cuddle her",
+                    "Both of you go to sleep",
+
+                    "EventJump", "Feng's Room", "ThenJumpToScene", "Sex, Feng subs.", "You dominate her with Sex",
+                    "EventJump", "Feng's Room", "ThenJumpToScene", "Sex, Feng doms.", "She dominates you with Sex",
+                    "You use a Talisman on her",
+                    "EventJump", "Feng's Room", "ThenJumpToScene", "Loving Sex.", "Both of you have passionate sex",
+
+                    "Footjob Loss",
+                    "Thighgrinding Loss",
+                    "Thighjob Loss",
+
+                    "HideOptionOnRequirementFail", "RequiresLessProgress", "1", "Take clothes off",
+                    "HideOptionOnRequirementFail", "RequiresMinimumProgress", "1", "Put clothes on",
+
+                    "FinalOption", "Go home and rethink your life choices.",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Take clothes off",
+            "theScene": [
+                "ChangeImageLayer", "Body", "1", "Nude",
+                "SetProgress", "1",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Put clothes on",
+            "theScene": [
+                "ChangeImageLayer", "Body", "1", "Clothed",
+                "SetProgress", "0",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Fuck her.",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Feng's Room", "Fuck her.",
+                "DisplayCharacters", "1", "EndLoop",
+                "SetProgress", "0",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "You use a Talisman on her",
+            "theScene": [
+                "Speaks",
+                    "Eh? You want to alter my mind with a different talisman then have sex? Well, alright!",
+                "Speaks",
+                    "I hope you have some because I don't have any extra ones of my own. But don't worry, it's not like doing this will destroy a talisman or anything.",
+                "Menu",
+                    "EventJump", "Feng's Room", "ThenJumpToScene", "Use a Perverted Talisman.", "Use the Perverted Talisman.",
+                    "EventJump", "Feng's Room", "ThenJumpToScene", "Use a Sealing Talisman.", "Use the Sealing Talisman.",
+                    "Nevermind the talisman play...",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Nevermind the talisman play...",
+            "theScene": [
+                "You reconsider.",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Head pat her",
+            "theScene": [
+                "Menu",
+                    "Feng denies it",
+                    "EventJump", "Feng's Room", "ThenJumpToScene", "Allows Pats", "Feng allows it",
+                    "EventJump", "Feng's Room", "ThenJumpToScene", "Eager For Pats", "Feng wants it",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Feng denies it",
+            "theScene": [
+                "GivePerkQuietly", "Gallery_Skipper",
+                "JumpToEventThenScene", "Feng's Room", "Head pat."
+            ]
+        },
+        {
+            "NameOfScene": "Both of you go to sleep",
+            "theScene": [
+                "Menu",
+                    "EventJump", "Feng's Room", "ThenJumpToScene", "Normal wake up.", "And then she wakes  you up",
+                    "EventJump", "Feng's Room", "ThenJumpToScene", "Wake up before feng", "And then you wake her up",
+                    "And then she howls at the moon",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "And then she howls at the moon",
+            "theScene": [
+                "TimeBecomesNight",
+                "JumpToEventThenScene", "Feng's Room", "Howling at the moon."
+            ]
+        },
+        {
+            "NameOfScene": "Thighjob Loss",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Feng",
+                        "ApplyStance", "Thighjob", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Thighgrinding Loss",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Feng",
+                        "ApplyStance", "Thigh Grinding", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Footjob Loss",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Feng",
+                        "ApplyStance", "Footjob", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that a horny Feng just isn't doing it for you now that she's here.",
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "TimeBecomesNormal",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Named NPCs/Gallery_Feng: Jumped to last function"
+            ]
+        }
+    ]
+}

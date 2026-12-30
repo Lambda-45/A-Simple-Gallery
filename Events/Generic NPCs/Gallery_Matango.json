@@ -1,0 +1,105 @@
+{
+    "name": "Gallery_Matango",
+    "Speakers": [
+        {
+            "name": "Matango",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "GetEventAndSetChoice", "Go back to the Gallery", "1", "Matango",
+                "You Enter the room, a flare of power as you close the door behind you lets you know the Matango will arrive.",
+                "ChangeBG", "DungeonMossyForest.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "StopBGM",
+                "Speaks",
+                "...",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "ChangeBG", "DungeonMossyForest.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "Menu",
+                    "She fucks you",
+                    "She overwelms you",
+                    "She ambushes you",
+                    "You walk into a den of Matangos",
+                    "HideOptionOnRequirementFail", "InverseRequirement", "RequiresPerk", "Mushroom Head","Get the Perk",
+                    "HideOptionOnRequirementFail", "RequiresPerk", "Mushroom Head","Remove the Perk",
+                    "Go home and rethink your life choices.",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "She fucks you",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                "Matango",
+                    "ApplyStance", "Sex", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "She overwelms you",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                "Matango",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "She ambushes you",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Matango Ambush", "EventStart",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "You walk into a den of Matangos",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Matango Den", "MatangoDenEnter",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Get the Perk",
+            "theScene": [
+                "GivePerkQuietly", "Mushroom Head",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Remove the Perk",
+            "theScene": [
+                "RemovePerkQuietly", "Mushroom Head",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that a horny Matango just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Generic NPCs/Gallery_Matango: Jumped to last function"
+            ]
+        }
+    ]
+}

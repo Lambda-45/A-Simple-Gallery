@@ -1,0 +1,171 @@
+{
+    "name": "gallery_event",
+    "Speakers": [
+        {
+            "name": "gallery_combat",
+            "postName": "",
+            "SpeakerType": "Essential"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene":"Pre",
+            "theScene": [
+                "HideMonsterEncounter",
+                "IfChoice", "1", "Tengu", "Tengu",
+                "IfChoice", "1", "Aiko", "Aiko",
+                "IfChoice", "1", "Shizu", "Shizu",
+
+                "Error: Gallery/Events/Gallery_CombatEvent: failed all checks in event \"Pre\""
+            ]
+        },{
+            "NameOfScene":"LoopA",
+            "theScene": [
+                "DisplayCharacters","EndLoop",
+                "JumpToScene", "Pre"
+            ]
+        },
+            {
+                "NameOfScene":"Tengu",
+                "theScene": [
+                    "DisplayCharacters", "Tengu", "EndLoop",
+                    "SetPostName", "Tengu",
+                    "IfChoice", "2", "Sex fetish mmW", "Sex fetish mmW",
+                    "IfChoice", "2", "Ass fetish mmW", "Ass fetish mmW",
+                    "IfChoice", "2", "Half way hypnotized", "Half way hypnotized",
+                    "IfChoice", "2", "Instant loss?", "Instant loss?",
+                    "IfChoice", "2", "Restrained Lovemaking", "Restrained Lovemaking",
+                    "Error: Gallery/Events/Gallery_CombatEvent: failed all checks in event \"Tengu\""
+                ]
+            },  {
+                    "NameOfScene": "Sex fetish mmW",
+                    "theScene": [
+                            "GivePerkQuietly", "Gallery_Skipper",
+                            "CallCombatEventAndScene", "TenguCombatEvents", "Sex fetish mmW",
+                            "EndLoop"
+                            ]
+                },{
+                    "NameOfScene":"Ass fetish mmW",
+                    "theScene": [
+                            "GivePerkQuietly", "Gallery_Skipper",
+                            "CallCombatEventAndScene", "TenguCombatEvents", "Ass fetish mmW",
+                            "EndLoop"
+                    ]
+                },{
+                    "NameOfScene":"Half way hypnotized",
+                    "theScene": [
+                            "CallCombatEventAndScene", "TenguCombatEvents", "Half way hypnotized"
+                    ]
+                },{
+                    "NameOfScene":"Instant loss?",
+                    "theScene": [
+                            "CallCombatEventAndScene", "TenguCombatEvents", "Instant loss?"
+                    ]
+                },{
+                    "NameOfScene":"Restrained Lovemaking",
+                    "theScene": [
+                            "CallCombatEventAndScene", "TenguCombatEvents", "Restrained Lovemaking"
+                    ]
+                },
+            {
+                "NameOfScene":"Aiko",
+                "theScene": [
+                    "DisplayCharacters", "Aiko", "EndLoop",
+                    "SetPostName", "Aiko",
+                    "IfChoice", "2", "SheFurious", "SheFurious",
+                    "IfChoice", "2", "TOOCOLD!", "TOOCOLD!",
+                    "IfChoice", "2", "Kissing Loss", "Kissing Loss",
+
+                    "Error: Gallery/Events/Gallery_CombatEvent: failed all checks in event \"Aiko\""
+                    ]
+            },  {
+                    "NameOfScene":"SheFurious",
+                    "theScene": [
+                            "CallCombatEventAndScene", "AikoCombatEvents", "SheFurious"
+                    ]
+                },{
+                    "NameOfScene":"TOOCOLD!",
+                    "theScene": [
+                            "CallCombatEventAndScene", "AikoCombatEvents", "TOOCOLD!"
+                    ]
+                },{
+                    "NameOfScene":"Kissing Loss",
+                    "theScene": [
+                            "CallCombatEventAndScene", "AikoCombatEvents", "Kissing Loss"
+                    ]
+                },
+            {
+                "NameOfScene":"Shizu",
+                "theScene": [
+                    "DisplayCharacters", "Kunoichi", "EndLoop",
+                    "SetPostName", "Shizu",
+                    "IfChoice", "2", "LosesFightFootjob", "LosesFightFootjob",
+                    "Error: Gallery/Events/Gallery_CombatEvent: failed all checks in event \"Shizu\""
+                ]
+            },  {
+                    "NameOfScene":"LosesFightFootjob",
+                    "theScene": [
+                            "CallCombatEventAndScene", "KunoichiCombatEvents", "LosesFightFootjob"
+                    ]
+                },
+
+        {
+            "NameOfScene":"Post",
+            "theScene":[
+                    "SetPostName", "",
+                "IfProgressEquals", "0", "Return",
+                "ChangeProgress", "-1"
+
+            ]
+        },{
+            "NameOfScene":"Return",
+            "theScene":[
+                    "ClearMonsterEncounter",
+                    "IfChoice", "3", "Gallery_Tengu", "Gallery_Tengu",
+                    "IfChoice", "3", "Gallery_Aiko", "Gallery_Aiko",
+                    "GameOver"
+            ]
+        },
+            {
+                "NameOfScene":"Gallery_Tengu",
+                "theScene":[
+                    "SetChoice", "3", "",
+                    "JumpToEventThenScene", "Gallery_Tengu", "Choice"
+                ]
+            },{
+                "NameOfScene":"Gallery_Aiko",
+                "theScene":[
+                    "SetChoice", "3", "",
+                    "JumpToEventThenScene", "Gallery_Aiko", "Choice"
+                ]
+            },
+
+
+
+
+
+
+
+
+
+
+
+
+
+            {
+                "NameOfScene":"_ChoiceGuide",
+                "theScene":[
+                "Progress: How many loops to do. 0 = 1; 1 = 2 etc.",
+                    "1: Monster to display",
+                    "2: Combat Event/Scene to jump to",
+                    "3: Gallery Event to jump back to (optional)"
+                ]
+            },
+        {
+            "NameOfScene":"EventBroke",
+            "theScene":[
+                "Error: Gallery/Events/Gallery_CombatEvent: Jumped to last function\n"
+            ]
+        }
+    ]
+}

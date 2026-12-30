@@ -1,0 +1,162 @@
+0.1.0:
+    Original FFAHYFT Mod
+0.2.0:
+    Added Meta.json
+    Added a Template for Monsters
+    General Structure:
+        -Simplified the Selection Process by moving the confirmation into the specific Monstergirl's Json file, thus removing the "Paid [Monstergirl]" Scenes, as well as Choice "1"
+        -Removed the 100 Eros Cost, I saw no gameplay reason to have it and in universe, I could see why monstergirs might provide this service for free, seeing as at the Brothel, they'd have to pay you for it
+        -Set Spirit to 0, which makes the added arousal and Surrender Perk unnessesary, while preventing an uninteded stancechange from the Opponent.
+        -Added errorcodes to events
+    Alraune:
+        Added Making out loss
+        Added "Closeup" CGs to the Apropiate options (Took too many atempts)
+
+0.3.0:
+    Refined and Finished Templates for the monster event, as well as the combat event and addition file
+    General Structure:
+        -Added a combat event for each monster. This needs to be done in order to run combat events, which is needed to trigger CGs (needs SetRoleStart, which can only be called while in combat)
+        -Added a hook for the combat envent, wich triggers when the specified monster enters combat in the "Special" stance. This overrides the "StartOfCombat" combatDialoge of the monster. Effects of that can be mitigated, but if an update changes it, changes will not be visible. If another mod edits this line, it will lead to conflicts. Just notify me in these cases.
+        -removed the surrender perk. All that remains now from the original mod is some flavor text.
+    Alraune:
+        -Fixed the method of displaying the CGs. The correct method is via SetRoleStart, which can only be done in combat
+    Slime:
+        Titfuck and stanceless loss
+        nothing else found in vanilla
+    Elf:
+        Loss:Sex, stanceless, 3some
+        Win: Sex, Anal, Making out, stanceless
+        -used the special stance to trigger DefeatMonster for the victory scenes
+
+0.4.0: 5.7.26
+    General Structure:
+        -Removed the 1st option of backing off when selecting a monster, because it's redundant and just adds 1 more click
+        -Removed the Dialog after selecting a location. Saving another Click.
+        -Made the Menu jump directly to the Events, rather than jumping to a scene whose sole point was to jump to the event. This will save a lot of scenes and maybe a bit of loading time.
+    Nicci:
+        -Added the stances and scenes. Turns out you can jump to a scene of a quest like it's a normal event.
+    DONE(18.8.26): Make the nectar bath event jump back after execution, so that you don't talk to vivian. Looks like it needs a special jump function that does not exist. Requested one on Discord. (I just jurryrigged my own method with the JUMP perk and prepend addition)
+    Kyra:
+        -Added the loss scenes, wich are unlocked from the start.
+        -Added the victory scenes, as well as an option to go directly to the post combat options. These are locked behind having the Green Scale (Mostly so that you don't sequence break the relationship, but I also think that you should have to unlock it)
+        -Added a response for quitting as soon as you see her. I think it's funny :)
+        -The name in the Menu will change depending of whether or not you have the green scale (optained by defeating her). The name in dialog is unchanged, because I don't care.
+
+0.5.0:  9.7.26
+    Created a TODO file for the Monsters. Monsters in Brackets are special cases that I'd do later
+    Imp:
+        Some stuff added, some is still missing
+    Matango:
+        Combat, Ambush and Den, as well as Perk added
+
+0.6.0:  12.7.26
+    General:
+        Used the Progress of Gallery_Shop to add the option to ignore Unlock conditions
+    Montain:
+        Harpy:
+            Loss 1, Loss 2 and Win Sex added.
+TODO: Add the CGs since they don't seem to be used with the above scenes
+        Minotaur:
+            Added Death by snusnu with and without penetration
+        Lizard:
+            Added Normal loss, Sex loss and Sex Win.
+TODO: Add toll bridge scenes. I could not find them.
+        Camilla:
+            Added the loss scenes and the meeting scenes, as well as a toggle for the web struggeling. Might rework it, might not (There are also differences in Progress. I don't think it makes much difference)
+        Bubbleslime:
+            Added Combat Scenes, as well as those from the Orchard
+    Temple:
+        Harpy:
+            Added loss and victory scenes
+        Tengu:
+            Added loss scenes, as well as submissive battle scenes.
+    DONE(25.7.26): Make it work. Problem seems to be that the Scenes have callbacks to combat
+        Kunoichi:
+            Added Victory and loss scenes (Sex Vs 2 has a Typo in Vanilla)
+            as well as the ropetrap scenes
+        Aiko:
+            Added The scenes of losing in normal and anal stance, as well as normal and anal victory.
+            Adding The combat orientated scenes fails just like the Tengu, because you NEED to be in combat for it.
+
+0.7.0:  26.7.26
+    General: -Added a placeholder enemy to do combat encounters that run specific combat events and then end combat. Can't do multiple rounds of events, because not ending the fight before it properly starts causes Problems. Also the Random function results in non random outcomes (FML).
+            The enemy's name is left intentionally blank, so that its displayed name can be changed at will. (by appending it's "attack" name)
+            -Added a custom random Event, that jumbles up the random call. Has to be used after initiating combat, but before a random call, that's suposed to be random.
+            It sucks that random calls do not introduce randomness :(
+            EDIT: turns out, the enemy just needs an image for randomness to occur. Added Coconut.jpg on 19.12.26. Unlike in TF2, it's vital for the function of the game.
+            Thanks for TRizzle for telling me about that potential problem.
+    Updated Template files.
+    Tengu:
+        -Corrected Combat only scenes using the new enemy.
+    Aiko:
+        -Same as Tengu. Combi scenes with Mimi will be added to Mimi's side, because the Menu is already large
+        -Added option to change bodytype
+
+0.8.0: 2.8.26
+    Knowlede: Experimented with "StoreCurrentEventSpotSkippingLines", which combined with a "prepend" addition and some more spaghetti, would allow me to skip the beginning parts of a scene. Usefull for skipping checks wihtout just coppying the scene to my mod.
+    -Mimi:
+        -Added her and Aiko's out of combat scenes. These scenes DO NOT return to the Gallery (since 0.9 they do). I'd need a return function that returns before hitting a jump. As of now, that does not exist.
+        -Named it as Mimi's room, because it also involves Aiko
+    -Feng:
+        -Added a lot. Has the same Problem as above
+    -Shizu:
+        -Was somehow easy.
+        -Options of last page change choice 3 of KunoichiCombatEvents to ambush, which should not cause problems when fighting in the temple
+    -Mionoi:
+        I kind of just gave up here. Messing with Progress events blows up the expected scope of the mod. Guess I'll add it after 1.0
+
+0.9.0: 18.8.26
+    General:
+        -Added the skip and jump related perks to control the flow of event execution. Tested it with existing characters. This might cause problems with other mods, that modify the same Events
+        -Retroactivly applied the EventStart / Choice split to the older Events. This alows jumping directly to the menu
+        -Added Errorcodes to the event additions that add jump and skip. This is needed, because any additional scenes get appended to the event, which means that a broken Event will no longer tell you about its brokenness.
+    Tengu:
+        -SKIP: added to Combat events
+    Feng:
+        -SKIP: used for denied hedpats
+        -JUMP: used for all temple scenes
+        -Fixed 2 bugs related to waking up to her howling at the moon
+        -Added an Option to toggle her clothes. I don't know why it's only for her doming you
+    Nicci:
+        -Tried to add a JUMP to the nectar batch scene. Because of how the scene is structured, it's not possible :(
+    Mimi and Aiko:
+        -JUMP: used for everything
+        -All out of combat scenes now return you to the gallery (Except getting drained by Mimi, which sends you to the Church)
+
+0.10.0: 25.8.26
+    -Created an Acount on GitGud in preperation to Upload it for everyone
+    -Changed editor to VSCodium
+    -Installed the MGD Extention. Somehow this was the hardest part of the Project so far.
+    The VSIX file can be downloaded from https://feltcutemightcleanlater.gallery.vsassets.io/_apis/public/gallery/publisher/feltcutemightcleanlater/extension/mgd-language/28.1.1/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage
+    It needs to be renamed to something with .VSIX at the end. The "28.1.1" can be replaced with any valid version. At the time of writing it's just the newest version.
+    General:
+        -The main point of the update is to standadise going back to the Gallery selection screan. Up to now some scenes do, others don't, and anything that sends you to church will not.
+    Church:
+        -Added an Option to jump back to the last viewed Monster. I wanted to make this automatic, but it ran into problems.
+        The Option will only show up after viewing a scene that kicks you out of the gallery, usually a combat loss
+    Nicci:
+        -You can also return to the gallery after her scenes. You just need to go to church and select the option
+    Imp:
+        -Still need some more stuff. I need to look into the nexus events and connected choices
+    Aiko:
+        -Fighting her off after struggeling will not return you to the gallery. I don't think I'll fix this, because you are not suposed to fight anyway
+
+0.11.0: 28.12.26
+    -After a bunch of time on and off, abandoned a tool I tried to make for viewing how scenes are connected in more complex events.
+    -Updated the mod to post 28.1. A lot of tags where completely removed. To my surprise, even the CardTypes where removable. Checked every old entry.
+        Removed the Blue Slime additions. They broke and on closer observation, where no longer needed.
+        Added the missing scenes from the imps (pre capital). Turns out it was part of the imp den.
+    -Redid the formating of all files. Now everything uses 4 spaces for tab
+    Caverns:
+        -Added Ghost, Salaris, Toxic Matango, Nova and Lumiren Scenes.
+TODO: Add Ghost Adventure. The point of this mod is easy acess to lewd scenes, as well as non-repeatable scenes.
+    -Started using Matador's "MGD Mod Maker" for analysing complex events and marking break points with it.
+        -Added most of Venefica's Scenes using the mod maker. While it's much faster and easier, it's still very time consuming
+
+0.12.0:
+    Town and Mimics:
+        -Added the Mimics
+    Options:
+        -Moved the unlock Option here
+        -Added the Perks "Peace" and "Quiet" for silencing Stella before sleep, and Dreams (when going to bed) respectively
+

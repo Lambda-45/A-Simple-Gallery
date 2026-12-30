@@ -1,0 +1,32 @@
+{
+    "name": "Combat_Gallery_Imp",
+    "Speakers": [
+        {
+            "name": "Imp",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene":"Start",
+            "theScene": [
+                "IfPlayerHasStance", "Special", "Win",
+                "|f|CallCombatEventAndScene|/|ImpCombatEvent|/|Intro|n|"
+            ]
+        },
+        {
+            "NameOfScene":"Win",
+            "theScene":[
+                "ClearStanceFromMonsterAndPlayer", "Special",
+                "DefeatMonster"
+            ]
+        },
+        {
+            "NameOfScene":"EventBroke",
+            "theScene":[
+                "Error: Gallery/Events/CombatEvents/Combat_Gallery_Imp: Jumped to last function"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "name": "Gallery_Toxic Matango",
+    "Speakers": [
+        {
+            "name": "Toxic Matango",
+            "postName": "",
+            "SpeakerType": "Monster"
+        },{
+            "name": "Amy",
+            "postName": "",
+            "SpeakerType": ""
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "GetEventAndSetChoice", "Go back to the Gallery", "1", "Toxic Matango",
+                "You Enter the room, a flare of power as you close the door behind you lets you know the Toxic Matango will arrive.",
+                "ChangeBG", "Caverns.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "StopBGM",
+                "Speaks",
+                "...",
+                "JumpToScene", "Choice"
+        ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "ChangeBG", "Caverns.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "Menu", "MaxMenuSlots", "6",
+                    "She dominates you",
+                    "You ravage her with a mushroom head penis",
+                    "You let her lead",
+                    "Lose to her",
+                    "Amy takes you to a Toxic Matango",
+                    "FinalOption", "Go home and rethink your life choices.",
+                "EndLoop"
+            ]
+        },{
+            "NameOfScene": "She dominates you",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Toxic Matango Sign", "TooHornyToRefuse",
+                "JumpToScene", "Choice"
+            ]
+        },{
+            "NameOfScene": "You ravage her with a mushroom head penis",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Toxic Matango Sign", "InstantFail",
+                "JumpToScene", "Choice"
+            ]
+        },{
+            "NameOfScene": "You let her lead",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Toxic Matango Sign", "Let her lead.",
+                "JumpToScene", "Choice"
+            ]
+        },{
+            "NameOfScene": "Lose to her",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Toxic Matango",
+                "StartCombat",
+                "GameOver"
+            ]
+        },{
+            "NameOfScene": "Amy takes you to a Toxic Matango",
+            "theScene": [
+                "DisplayCharacters", "2", "EndLoop",
+                "CallEventAndSceneThenReturn", "Voracious Huntress", "Amy takes you to her toxic matango friend.",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that a horny Toxic Matango just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Generic NPCs/Gallery_Toxic Matango: Jumped to last function"
+            ]
+        }
+    ]
+}

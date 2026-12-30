@@ -1,0 +1,226 @@
+{
+    "name": "Custom Gallery",
+    "CardType": "Shopping",
+    "Speakers": [{
+        "name": "Proprietor",
+        "postName": "",
+        "SpeakerType": "?"
+    }],
+    "EventText": [{
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "Looking at the understated Building, you enter",
+                "RemovePerkQuietly", "Gallery_Jumper", "RemovePerkQuietly", "Gallery_Skipper",
+                "GetEventAndSetProgress", "Go back to the Gallery", "1",
+                "Speaks",
+                    "Welcome to Fantastic Fucks and Here You'll Find Them! What Monster would you like to \"meet?\"",
+                "JumpToScene", "Choices"
+            ]
+        },
+        {
+            "NameOfScene": "Choices",
+            "theScene": [
+                "IfProgressEqualsOrGreater", "1", "Choices_All",
+                "JumpToScene", "Choices_Some"
+            ]
+        },		{
+            "NameOfScene": "Choices_Some",
+            "theScene": [
+                "Menu",
+                    "RequiresMinimumProgressFromEvent", "Bag Mimic", "1", "Town and Mimics", "HideOptionOnRequirementFail",
+                    "RequiresItem", "Vandal Note", "Mystic Forest", "HideOptionOnRequirementFail",
+                    "RequiresItem", "Sigil Of Allure", "Forest Dungeon", "HideOptionOnRequirementFail",
+                    "RequiresItem", "Temple Checkpoint Gem", "Mountain", "HideOptionOnRequirementFail",
+                    "RequiresItem", "Sigil Of Will-Power", "Will-Power Temple", "HideOptionOnRequirementFail",
+                    "RequiresItem", "Labyrinth Checkpoint Gem", "Cavern", "HideOptionOnRequirementFail",
+                    "Options",
+                    "FinalOption", "Leave",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Town and Mimics",
+            "theScene": [
+                "Menu",
+                    "EventJump", "Gallery_Stella", "Stella, the bag mimic",
+                    "EventJump", "Gallery_Silva", "Silva, the clingy mimic",
+                    "EventJump", "Gallery_Auria", "Auria, the golden mimic",
+                    
+                    "EventJump", "Custom Gallery", "ThenJumpToScene", "Choices", "Go back",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Choices_All",
+            "theScene": [
+                "Menu",
+                    "Town and Mimics",
+                    "Mystic Forest",
+                    "Forest Dungeon",
+                    "Mountain",
+                    "Will-Power Temple",
+                    "Cavern",
+                    "Options",
+                    "FinalOption", "Leave",
+                "EndLoop"
+            ]
+        },
+
+        {
+            "NameOfScene": "Mystic Forest",
+            "theScene": [
+                "Menu",
+                    "EventJump", "Gallery_Alraune", "Alraune",
+                    "EventJump", "Gallery_Blue Slime", "Slime",
+                    "EventJump", "Gallery_Elf", "Elf",
+                    "EventJump", "Gallery_Nicci", "Nicci",
+                    "EventJump", "Gallery_Kyra", "HideOptionOnRequirementFail", "InverseRequirement", "RequiresItem", "Green Scale","Strange Lizard Girl",
+                    "EventJump", "Gallery_Kyra", "HideOptionOnRequirementFail","RequiresItem", "Green Scale","Kyra",
+                    "EventJump", "Custom Gallery", "ThenJumpToScene", "Choices", "Go back",
+                    "EventJump", "Gallery_Venefica", "Venefica",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Forest Dungeon",
+            "theScene": [
+                "Menu",
+                    "EventJump", "Gallery_Imp", "Imp",
+                    "EventJump", "Gallery_Matango", "Matango",
+                    "EventJump", "Custom Gallery", "ThenJumpToScene", "Choices", "Go back",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Mountain",
+            "theScene": [
+                "Menu",
+                    "EventJump", "Gallery_Harpy", "Harpy",
+                    "EventJump", "Gallery_Minotaur", "Minotaur",
+                    "EventJump", "Gallery_Lizard", "Lizard",
+                    "EventJump", "Gallery_Camilla", "Camilla",
+                    "EventJump", "Gallery_Bubble Slime", "Bubbleslime",
+                    "EventJump", "Custom Gallery", "ThenJumpToScene", "Choices", "Go back",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Will-Power Temple",
+            "theScene": [
+                "Menu",
+                    "EventJump", "Gallery_TenguHarpy", "Harpy Tengu",
+                    "EventJump", "Gallery_Tengu", "Tengu",
+                    "EventJump", "Gallery_Kunoichi", "Kunoichi",
+                    "EventJump", "Gallery_Aiko", "Aiko",
+                    "EventJump", "Gallery_Bed-Chan", "Mimi's room",
+                        "EventJump", "Custom Gallery", "ThenJumpToScene", "Choices", "Go back",
+                    "EventJump", "Gallery_Feng", "Feng",
+                    "EventJump", "Gallery_Minoni", "(Minoni)",
+                    "EventJump", "Gallery_Kotone", "(Kotone)",
+                    "EventJump", "Gallery_Shizu", "Shizu",
+                    "EventJump", "Gallery_Onis", "The Oni Twins",
+                        "EventJump", "Custom Gallery", "ThenJumpToScene", "Choices", "Go back",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Cavern",
+            "theScene": [
+                "Menu", "MaxMenuSlots", "5",
+                    "EventJump", "Gallery_Ghost", "Ghost",
+                    "EventJump", "Gallery_Salaris", "Salaris",
+                    "EventJump", "Gallery_Toxic Matango", "Toxic Matango",
+                    "EventJump", "Gallery_Nova", "Nova",
+                        "EventJump", "Custom Gallery", "ThenJumpToScene", "Choices", "Go back",
+                    "EventJump", "Gallery_Amy", "Amy",
+                    "EventJump", "Gallery_Lumiren", "Lumiren",
+                    "EventJump", "Gallery_Tabitha", "Tabitha",
+
+                        "EventJump", "Custom Gallery", "ThenJumpToScene", "Choices", "Go back",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Options",
+            "theScene": [
+                "Menu",
+                    "HideOptionOnRequirementFail", "RequiresMinimumProgress", "1", "Enable Reqirements",
+                    "HideOptionOnRequirementFail", "RequiresLessProgress", "1", "Disable Reqirements",
+                    "HideOptionOnRequirementFail", "InverseRequirement", "RequiresPerk", "Gallery_Peace", "Disable Stella's interruptions when going to bed",
+                    "HideOptionOnRequirementFail", "RequiresPerk", "Gallery_Peace", "Enable Stella's interruptions when going to bed",
+                    "HideOptionOnRequirementFail", "InverseRequirement", "RequiresPerk", "Gallery_Quiet", "Disable Dreams",
+                    "HideOptionOnRequirementFail", "RequiresPerk", "Gallery_Quiet", "Enable Dreams",
+                    "EventJump", "Custom Gallery", "ThenJumpToScene", "Choices", "Go back",
+                "EndLoop"
+            ]
+        },  {
+                "NameOfScene": "Enable Reqirements",
+                "theScene": [
+                    "SetProgress", "0",
+                    "JumpToScene","Options"
+                ]
+            },{
+                "NameOfScene": "Disable Reqirements",
+                "theScene": [
+                    "SetProgress", "1",
+                    "JumpToScene","Options"
+                ]
+            },{
+                "NameOfScene": "Enable Stella's interruptions when going to bed",
+                "theScene": [
+                    "RemovePerkQuietly", "Gallery_Peace",
+                    "JumpToScene","Options"
+                ]
+            },{
+                "NameOfScene": "Disable Stella's interruptions when going to bed",
+                "theScene": [
+                    "GivePerkQuietly", "Gallery_Peace",
+                    "JumpToScene","Options"
+                ]
+            },{
+                "NameOfScene": "Enable Dreams",
+                "theScene": [
+                    "RemovePerkQuietly", "Gallery_Quiet",
+                    "JumpToScene","Options"
+                ]
+            },{
+                "NameOfScene": "Disable Dreams",
+                "theScene": [
+                    "GivePerkQuietly", "Gallery_Quiet",
+                    "JumpToScene","Options"
+                ]
+            },
+        {
+            "NameOfScene": "EventReturn",
+            "theScene": [
+                "ChangeBG", "town.png",
+        "DisplayCharacters", "EndLoop",
+        "IfPlayerSpiritGone",
+            "Game Over",
+        "Speaks",
+                "Still going strong I see? What now?",
+                "JumpToScene",
+                "Choices"
+            ]
+        },
+        {
+            "NameOfScene": "Game Over",
+            "theScene": [
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Leave",
+            "theScene": [
+                "GetEventAndSetProgress", "Go back to the Gallery", "0",
+                "Speaks", "Until next time then!"
+            ]
+        },
+    {
+    "NameOfScene": "EventBroke",
+    "theScene": [
+        "Error: Gallery/Events/1/Gallery_Shop: Jumped to last function"
+        ]
+    }
+    ]
+}

@@ -1,0 +1,105 @@
+{
+    "name": "Gallery_Salaris",
+    "Speakers": [
+        {
+            "name": "Salaris",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "GetEventAndSetChoice", "Go back to the Gallery", "1", "Salaris",
+                "You Enter the room, a flare of power as you close the door behind you lets you know the Salaris will arrive.",
+                "ChangeBG", "Caverns.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "StopBGM",
+                "Speaks",
+                "...",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "ChangeBG", "Caverns.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "Menu", "MaxMenuSlots", "6",
+                    "Brothel Scene",
+                    "Cavern intro Scene",
+                    "Lose to 1",
+                    "Lose to 2",
+                    "Win while getting a BJ",
+                    "FinalOption", "Go home and rethink your life choices.",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Brothel Scene",
+            "theScene": [
+                "ChangeBG", "BarNight.png",
+                "CallEventAndSceneThenReturn", "Bar Glory Hole Long Tongue", "EventStart",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Cavern intro Scene",
+            "theScene": [
+                "DisplayCharacters","EndLoop",
+                "GetEventAndSetProgress", "Caverns Intro", "0",
+                "CallEventAndSceneThenReturn", "Caverns Intro", "EventStart",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Lose to 2",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Salaris",
+                    "Salaris",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Lose to 1",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Salaris",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Win while getting a BJ",
+            "theScene": [
+                "...",
+                "CombatEncounter",
+                    "Salaris",
+                        "ApplyStance", "Special",
+                        "ApplyStance", "Blowjob", "Restrainer",
+                "StartCombat",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that a horny Salaris just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Generic NPCs/Gallery_Salaris: Jumped to last function"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,168 @@
+{
+    "name": "Gallery_Aiko",
+    "Speakers": [
+        {
+            "name": "Aiko",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "GetEventAndSetChoice", "Go back to the Gallery", "1", "Aiko",
+                "You Enter the room, a flare of power as you close the door behind you lets you know Aiko will arrive.",
+                "ChangeBG", "templeBlue.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "StopBGM",
+                "Speaks",
+                "...",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "ChangeBG", "templeBlue.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "Menu", "MaxMenuSlots", "5",
+
+                    "HideOptionOnRequirementFail", "RequiresChoiceFromEvent", "Bed Mimic", "10", "", "Change her shape to \"plush\"",
+                    "HideOptionOnRequirementFail", "RequiresChoiceFromEvent", "Bed Mimic", "10", "Plush", "Change her shape to \"slim\"",
+                    "HideOptionOnRequirementFail", "RequiresChoiceFromEvent", "Bed Mimic", "10", "Slim", "Change her shape to \"normal\"",
+
+
+                    "Kissing Loss",
+                    "Lose Paizuri",
+                    "Lose Anal",
+                    "She's angry",
+
+                    "Get too cold",
+                    "Get Tempted to warm up",
+                    "Get Tempted after winning",
+                    "Win Anal",
+
+                    "FinalOption", "Go home and rethink your life choices.",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Change her shape to \"normal\"",
+            "theScene": [
+                "GetEventAndSetChoice", "Bed Mimic", "10", "",
+                "ChangeImageLayer", "ImageSetPersist", "1", "Thicker",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Change her shape to \"plush\"",
+            "theScene": [
+                "GetEventAndSetChoice", "Bed Mimic", "10", "Plush",
+                "ChangeImageLayer", "ImageSetPersist", "1", "Plush",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Change her shape to \"slim\"",
+            "theScene": [
+                "GetEventAndSetChoice", "Bed Mimic", "10", "Slim",
+                "ChangeImageLayer", "ImageSetPersist", "1", "Slim",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Lose Paizuri",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Aiko",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Lose Anal",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Aiko",
+                        "ApplyStance", "Anal", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Get Tempted to warm up",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "The Frozen Room", "Warm up.",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Get Tempted after winning",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "AikoCombatEvents", "Temptation Victory Scene",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Win Anal",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "AikoCombatEvents", "Anal Victory Scene",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Kissing Loss",
+            "theScene": [
+                "GetEventAndSetChoice", "gallery_event", "1", "Aiko",
+                "GetEventAndSetChoice", "gallery_event", "2", "Kissing Loss",
+                "GetEventAndSetChoice", "gallery_event", "3", "Gallery_Aiko",
+                "CombatEncounter",
+                    "gallery_combat",
+                "StartCombat",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "She's angry",
+            "theScene": [
+                "GetEventAndSetChoice", "gallery_event", "1", "Aiko",
+                "GetEventAndSetChoice", "gallery_event", "2", "SheFurious",
+                "GetEventAndSetChoice", "gallery_event", "3", "Gallery_Aiko",
+                "CombatEncounter",
+                    "gallery_combat",
+                "StartCombat",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+        "NameOfScene": "Get too cold",
+        "theScene": [
+            "GetEventAndSetChoice", "gallery_event", "1", "Aiko",
+            "GetEventAndSetChoice", "gallery_event", "2", "TOOCOLD!",
+            "GetEventAndSetChoice", "gallery_event", "3", "Gallery_Aiko",
+            "CombatEncounter",
+                "gallery_combat",
+            "StartCombat",
+            "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that a horny Aiko just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Named NPCs/Gallery_Aiko: Jumped to last function"
+            ]
+        }
+    ]
+}

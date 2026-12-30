@@ -1,0 +1,215 @@
+{
+  "name": "Gallery_Progress Transfer",
+  "CardType": "Event",
+  "EventText": [
+    {
+      "NameOfScene": "EventStart",
+      "theScene": [
+      "GetEventAndSetChoice", "Go back to the Gallery", "1", "Minoni",
+      "You Enter the room, a flare of power as you close the door behind you lets you know Minoni will arrive.",
+        "DisplayCharacters",
+        "1",
+        "EndLoop",
+        "StopBGM",
+        "Speaks",
+          "...",
+        "JumpToScene", "Choice"
+      ]
+    },
+    {
+      "NameOfScene": "Copy",
+      "theScene": [
+        "CallSceneThenReturn", "Take",
+        "CallSceneThenReturn", "Give"
+      ]
+    },
+    {
+      "NameOfScene": "Take",
+      "theScene": [
+        "SetProgress", "0",
+        "CallNextSceneJumpThenReturn", "GetAnEventsProgressThenIfEqualsOrGreater", "Gallery_Minoni", "128", "0x80",
+        "CallNextSceneJumpThenReturn", "GetAnEventsProgressThenIfEqualsOrGreater", "Gallery_Minoni", "64", "0x40",
+        "CallNextSceneJumpThenReturn", "GetAnEventsProgressThenIfEqualsOrGreater", "Gallery_Minoni", "32", "0x20",
+        "CallNextSceneJumpThenReturn", "GetAnEventsProgressThenIfEqualsOrGreater", "Gallery_Minoni", "16", "0x10",
+        "CallNextSceneJumpThenReturn", "GetAnEventsProgressThenIfEqualsOrGreater", "Gallery_Minoni", "8", "0x08",
+        "CallNextSceneJumpThenReturn", "GetAnEventsProgressThenIfEqualsOrGreater", "Gallery_Minoni", "4", "0x04",
+        "CallNextSceneJumpThenReturn", "GetAnEventsProgressThenIfEqualsOrGreater", "Gallery_Minoni", "2", "0x02",
+        "CallNextSceneJumpThenReturn", "GetAnEventsProgressThenIfEqualsOrGreater", "Gallery_Minoni", "1", "0x01",
+        "[ProgressDisplay]"
+      ]
+    },
+      {
+        "NameOfScene": "0x80",
+        "theScene": [
+          "ChangeProgress", "128",
+          "GetEventAndChangeProgress", "Gallery_Minoni", "-128"
+        ]
+      },{
+        "NameOfScene": "0x40",
+        "theScene": [
+          "ChangeProgress", "64",
+          "GetEventAndChangeProgress", "Gallery_Minoni", "-64"
+        ]
+      },{
+        "NameOfScene": "0x20",
+        "theScene": [
+          "ChangeProgress", "32",
+          "GetEventAndChangeProgress", "Gallery_Minoni", "-32"
+        ]
+      },{
+        "NameOfScene": "0x10",
+        "theScene": [
+          "ChangeProgress", "16",
+          "GetEventAndChangeProgress", "Gallery_Minoni", "-16"
+        ]
+      },{
+        "NameOfScene": "0x08",
+        "theScene": [
+          "ChangeProgress", "8",
+          "GetEventAndChangeProgress", "Gallery_Minoni", "-8"
+        ]
+      },{
+        "NameOfScene": "0x04",
+        "theScene": [
+          "ChangeProgress", "4",
+          "GetEventAndChangeProgress", "Gallery_Minoni", "-4"
+        ]
+      },{
+        "NameOfScene": "0x02",
+        "theScene": [
+          "ChangeProgress", "2",
+          "GetEventAndChangeProgress", "Gallery_Minoni", "-2"
+        ]
+      },{
+        "NameOfScene": "0x01",
+        "theScene": [
+          "ChangeProgress", "1",
+          "GetEventAndChangeProgress", "Gallery_Minoni", "-1"
+        ]
+      },
+    {
+      "NameOfScene": "Give",
+      "theScene": [
+        "GetEventAndSetProgress", "Gallery_Minoni", "0",
+        "CallNextSceneJumpThenReturn", "IfProgressEqualsOrGreater", "128", "-0x80",
+        "CallNextSceneJumpThenReturn", "IfProgressEqualsOrGreater", "64", "-0x40",
+        "CallNextSceneJumpThenReturn", "IfProgressEqualsOrGreater", "32", "-0x20",
+        "CallNextSceneJumpThenReturn", "IfProgressEqualsOrGreater", "16", "-0x10",
+        "CallNextSceneJumpThenReturn", "IfProgressEqualsOrGreater", "8", "-0x08",
+        "CallNextSceneJumpThenReturn", "IfProgressEqualsOrGreater", "4", "-0x04",
+        "CallNextSceneJumpThenReturn", "IfProgressEqualsOrGreater", "2", "-0x02",
+        "CallNextSceneJumpThenReturn", "IfProgressEqualsOrGreater", "1", "-0x01",
+        "[ProgressDisplay]"
+      ]
+    },
+      {
+        "NameOfScene": "-0x80",
+        "theScene": [
+          "ChangeProgress", "-128",
+          "GetEventAndChangeProgress", "Gallery_Minoni", "128"
+        ]
+      },{
+        "NameOfScene": "-0x40",
+        "theScene": [
+          "ChangeProgress", "-64",
+          "GetEventAndChangeProgress", "Gallery_Minoni", "64"
+        ]
+      },{
+        "NameOfScene": "-0x20",
+        "theScene": [
+          "ChangeProgress", "-32",
+          "GetEventAndChangeProgress", "Gallery_Minoni", "32"
+        ]
+      },{
+        "NameOfScene": "-0x10",
+        "theScene": [
+          "ChangeProgress", "-16",
+          "GetEventAndChangeProgress", "Gallery_Minoni", "16"
+        ]
+      },{
+        "NameOfScene": "-0x08",
+        "theScene": [
+          "ChangeProgress", "-8",
+          "GetEventAndChangeProgress", "Gallery_Minoni", "8"
+        ]
+      },{
+        "NameOfScene": "-0x04",
+        "theScene": [
+          "ChangeProgress", "-4",
+          "GetEventAndChangeProgress", "Gallery_Minoni", "4"
+        ]
+      },{
+        "NameOfScene": "-0x02",
+        "theScene": [
+          "ChangeProgress", "-2",
+          "GetEventAndChangeProgress", "Gallery_Minoni", "2"
+        ]
+      },{
+        "NameOfScene": "-0x01",
+        "theScene": [
+          "ChangeProgress", "-1",
+          "GetEventAndChangeProgress", "Gallery_Minoni", "1"
+        ]
+      },
+    {
+      "NameOfScene": "input",
+      "theScene": [
+        "[ProgressDisplay]",
+        "InputProgress","SetProgress", "0", "AddInputToProgress",
+        "[ProgressDisplay]",
+        "JumpToScene", "Choice"
+      ]
+    },
+    {
+      "NameOfScene": "c",
+      "theScene": [
+      "CallEventAndSceneThenReturn", "Gallery_Progress Transfer", "Take",
+      "Progress here: [ProgressDisplay]"
+      ]
+    },
+    {
+      "NameOfScene": "input",
+      "theScene": [
+        "[ProgressDisplay]",
+        "InputProgress","SetProgress", "0", "AddInputToProgress",
+        "[ProgressDisplay]",
+        "JumpToScene", "Choice"
+      ]
+    },
+    {
+      "NameOfScene": "Go home and rethink your life choices.",
+      "theScene": [
+        "You decide that a horny Minoni just isn't doing it for you now that she's here.",
+        "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+      ]
+    },
+
+    {
+      "NameOfScene": "Check Progress",
+      "theScene": [
+
+        "Current progress:[ProgressDisplay]","SetProgress", "1",
+        "Menu", "MaxMenuSlots", "6",
+          "Option",
+          "FinalOption", "Go back",
+        "EndLoop"
+      ]
+    },
+      {
+        "NameOfScene": "Option",
+        "theScene": [
+          "",
+
+          "JumpToScene", "Check progress"
+        ]
+      },
+
+
+    {
+      "NameOfScene": "EventBroke",
+      "theScene": [
+        "Error: Gallery/Events/Gallery_Progress Transfer: Jumped to last function"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+    "name": "Gallery_Lumiren",
+    "Speakers": [
+        {
+            "name": "Lumiren",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "SetChoice", "1", "",
+                "CallNextSceneJumpThenReturn", "GetEventAndIfChoice", "Lumiren's Song", "1", "Hi", "Set_Flag_1",
+                "GetEventAndSetChoice", "Go back to the Gallery", "1", "Lumiren",
+                "ChangeBG", "CavernsLumiren.png",
+                "StopBGM",
+                "DisplayCharacters", "1", "EndLoop",
+                    "You Enter the room, a flare of power as you close the door behind you lets you know the Lumiren will arrive.",
+                "ChangeImageLayer", "Expression","1", "LipLickGlow","Speaks",
+                    "Do you like my tentacles?",
+                "JumpToScene", "Choice"
+            ]
+        },  {
+                "NameOfScene": "Set_Flag_1",
+                "theScene": [
+                    "SetChoice", "1", "Hi"
+                ]
+            },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "ChangeBG", "CavernsLumiren.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "Menu", "MaxMenuSlots", "3",
+                    "She dominates you",
+                    "You dominate her",
+                    "Romantic sex",
+                        "FinalOption", "Go home and rethink your life choices.",
+                    "Charge at her",
+                    "Talk with her for the first time",
+                    "Talk with her",
+                "EndLoop"
+            ]
+        },  {
+                "NameOfScene": "She dominates you",
+                "theScene": [
+                    "CallEventAndSceneThenReturn", "Lumiren's Song", "Give in...",
+                    "JumpToScene", "Choice"
+                ]
+            },{
+                "NameOfScene": "You dominate her",
+                "theScene": [
+                    "CallEventAndSceneThenReturn", "Lumiren's Song", "Fuck her!",
+                    "JumpToScene", "Choice"
+                ]
+            },{
+                "NameOfScene": "Romantic sex",
+                "theScene": [
+                    "CallEventAndSceneThenReturn", "Lumiren's Song", "'Yes...'",
+                    "JumpToScene", "Choice"
+                ]
+            },{
+                "NameOfScene": "Charge at her",
+                "theScene": [
+                    "CallEventAndSceneThenReturn", "Lumiren's Song", "Attack her!",
+                    "JumpToScene", "Choice"
+                ]
+            },{
+                "NameOfScene": "Talk with her for the first time",
+                "theScene": [
+                    "GetEventAndSetChoice", "Lumiren's Song", "1", "",
+                    "CallEventAndSceneThenReturn", "Lumiren's Song", "'... Hi?'",
+                    "IfChoice", "1", "", "Get_Flag_1",
+                    "JumpToScene", "Choice"
+                ]
+            },{
+                "NameOfScene": "Talk with her",
+                "theScene": [
+                    "GetEventAndSetChoice", "Lumiren's Song", "1", "Hi",
+                    "CallEventAndSceneThenReturn", "Lumiren's Song", "'... Hi?'",
+                    "IfChoice", "1", "", "Get_Flag_1",
+                    "JumpToScene", "Choice"
+                ]
+            },  {
+                    "NameOfScene": "Get_Flag_1",
+                    "theScene": [
+                        "GetEventAndSetChoice", "Lumiren's Song", "1", "",
+                        "JumpToScene", "Choice"
+                    ]
+                },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that a horny Lumiren just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Generic NPCs/Gallery_Lumiren: Jumped to last function"
+            ]
+        }
+    ]
+}

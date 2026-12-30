@@ -1,0 +1,162 @@
+{
+    "name": "",
+    "IDname": "gallery_combat",
+    "species": "Eldritch",
+    "gender": "no",
+    "description": "You have no idea what you are looking at. Your mind cannot comprehend the true nature of the entity infront you you.\nNevertheless, you seem to be just ok infront of it",
+    "encyclopedia": "",
+    "tags": "none",
+    "generic": "False",
+    "requires": [ ""],
+    "skillList": [
+        ""
+    ],
+    "perks": [ ""],
+    "stats": {
+        "lvl": "1",
+        "Exp": "0",
+        "max_hp": "100",
+        "max_ep": "10",
+        "max_sp": "1",
+        "Power": "5",
+        "Technique": "5",
+        "Intelligence": "5",
+        "Allure": "5",
+        "Willpower": "5",
+        "Luck": "5"
+    },
+    "Fetishes": [ ""],
+    "BodySensitivity": {
+        "Sex": "0",
+        "Ass": "0",
+        "Breasts": "0",
+        "Mouth": "0",
+        "Seduction": "0",
+        "Magic": "0",
+        "Pain": "0",
+        "Holy": "0",
+        "Unholy": "0"
+    },
+    "resistancesStatusEffects": {
+        "Stun": "100",
+        "Charm": "100",
+        "Aphrodisiac": "100",
+        "Restraints": "100",
+        "Sleep": "100",
+        "Trance": "100",
+        "Paralysis": "100",
+        "Debuff": "100"
+    },
+    "moneyDropped": "0",
+    "ItemDropList": [],
+    "lossScenes": [
+        {
+            "NameOfScene": "",
+            "move": "",
+            "stance": "",
+            "includes": [ ""],
+            "theScene": [
+            ""
+            ],
+            "picture": ""
+        }
+    ],
+    "combatDialogue": [
+                {
+        "lineTrigger": "MonsterArrived",
+        "move": [""],
+        "theText":[
+        "|f|CallCombatEventAndScene|/|gallery_event|/|Pre|n|"
+        ]
+        },{
+        "lineTrigger": "StartOfCombat",
+        "move": [""],
+        "theText":[
+        "|f|CallCombatEventAndScene|/|gallery_event|/|Post|n|"
+        ]
+        },{
+        "lineTrigger": "StartOfRound",
+        "move": [""],
+        "theText":[
+        "|f|CallCombatEventAndScene|/|gallery_event|/|LoopA|n|"
+        ]
+        },{
+        "lineTrigger": "EndOfRound",
+        "move": [""],
+        "theText":[
+        "|f|CallCombatEventAndScene|/|gallery_event|/|Post|n|"
+        ]
+        },{
+            "lineTrigger": "HitWith",
+            "move": "",
+            "theText": [
+            ""
+            ]
+        },{
+            "lineTrigger": "UsesMove",
+            "move": "",
+            "theText": [
+            ""
+            ]
+        },{
+            "lineTrigger": "LowHealth",
+            "move": "",
+            "theText": [
+            ""
+            ]
+        },{
+            "lineTrigger": "PlayerLowHealth",
+            "move": "",
+            "theText": [
+            ""
+            ]
+        },{
+            "lineTrigger": "OnPlayerOrgasm",
+            "move": "Stop hitting yourself",
+            "theText": [
+            ""
+            ]
+        },{
+            "lineTrigger": "onOrgasm",
+            "move": "",
+            "theText": [
+            "No, this is not how you are suposed to play this game"
+            ]
+        },{
+            "lineTrigger": "OnSurrender",
+            "move": "",
+            "theText": [ "Understandable, but how?"]
+        }
+    ],
+    "victoryScenes": [
+        {
+            "NameOfScene": "",
+            "move": "",
+            "stance": "",
+            "includes": [ ""],
+            "theScene": [
+            ""
+            ],
+            "picture": ""
+        }
+    ],
+    "pictures": [
+        {
+    "Name": "Base",
+    "StartOn": "1",
+    "AlwaysOn": "1",
+    "IsScene": "0",
+    "TheBody": "1",
+    "Overlay": "No",
+    "setXalign": "0.0",
+    "setYalign": "0.13",
+    "Images": [
+      {
+        "Name": "Base",
+        "File": "../Mods/Gallery/Monsters/Coconut.png",
+        "setXalign": "0.0",
+        "setYalign": "0.0"
+      }]
+  }
+    ]
+}

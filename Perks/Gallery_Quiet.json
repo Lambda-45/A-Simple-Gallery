@@ -1,0 +1,10 @@
+{
+    "name": "Gallery_Quiet",
+    "description": "This Perk is for skipping Stella's nagging, when going to sleep early",
+
+
+    "PerkType": [ ""],
+    "EffectPower": [ "0"],
+
+    "PlayerCanPurchase": "No"
+}

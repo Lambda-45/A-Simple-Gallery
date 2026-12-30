@@ -1,0 +1,86 @@
+{
+  "name": "Gallery_Minoni",
+  "Speakers": [
+    {
+      "name": "Minoni",
+      "postName": "",
+      "SpeakerType": "Monster"
+    }
+  ],
+  "EventText": [
+    {
+      "NameOfScene": "EventStart",
+      "theScene": [
+      "GetEventAndSetChoice", "Go back to the Gallery", "1", "Minoni",
+      "You Enter the room, a flare of power as you close the door behind you lets you know Minoni will arrive.",
+        "DisplayCharacters",
+        "1",
+        "EndLoop",
+        "StopBGM",
+        "Speaks",
+          "...",
+        "JumpToScene", "Choice"
+      ]
+    },
+    {
+      "NameOfScene": "Choice",
+      "theScene": [
+        "Menu",
+          "input",
+          "check",
+        "EndLoop"
+      ]
+    },
+    {
+      "NameOfScene": "input",
+      "theScene": [
+        "[ProgressDisplay]",
+        "InputProgress","SetProgress", "0", "AddInputToProgress",
+        "[ProgressDisplay]",
+        "JumpToScene", "Choice"
+      ]
+    },
+    {
+      "NameOfScene": "check",
+      "theScene": [
+      "CallEventAndSceneThenReturn", "Gallery_Progress Transfer", "Copy",
+      "Progress here: [ProgressDisplay]"
+      ]
+    },
+    {
+      "NameOfScene": "Go home and rethink your life choices.",
+      "theScene": [
+        "You decide that a horny Minoni just isn't doing it for you now that she's here.",
+        "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+      ]
+    },
+
+    {
+      "NameOfScene": "Check Progress",
+      "theScene": [
+
+        "Current progress:[ProgressDisplay]","SetProgress", "1",
+        "Menu", "MaxMenuSlots", "6",
+          "Option",
+          "FinalOption", "Go back",
+        "EndLoop"
+      ]
+    },
+      {
+        "NameOfScene": "Option",
+        "theScene": [
+          "",
+
+          "JumpToScene", "Check progress"
+        ]
+      },
+
+
+    {
+      "NameOfScene": "EventBroke",
+      "theScene": [
+        "Error: Gallery/Events/2/Gallery_Minoni: Jumped to last function"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+    "name": "TenguCombatEvents",
+    "Addition": "Yes",
+    "EventText": [
+        {
+            "NameOfScene": "Sex fetish mmW",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "6",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart"
+            ]
+        },
+        {
+            "NameOfScene": "Ass fetish mmW",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "12",
+                    "IfHasPerk", "Gallery_Skipper", "Gallery_SkipStart"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_SkipStart",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Skipper",
+                "GoBackToStoredEvent"
+            ]
+        },
+        {
+            "NameOfScene": "_Gallery_Error",
+            "theScene": [
+                "Error: The Event \"TenguCombatEvents\" jumped to the last scene. Some jump call is faulty, probably a typo. The Event is also being modified by the Gallery Mod.\nYou can find the Addition at Gallery/Events/Black Magick/Simple/Tengu"
+            ]
+        }
+    ]
+}

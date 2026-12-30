@@ -1,0 +1,204 @@
+{
+    "name": "Gallery_Silva",
+    "Speakers": [
+        {
+            "name": "Mimic",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+        "NameOfScene": "EventStart",
+        "theScene": [
+            "GetEventAndSetChoice", "Go back to the Gallery", "1", "Silva",
+            "You Enter the room, a flare of power as you close the door behind you lets you know Silva will arrive.",
+            "ChangeBG", "InnRoomLewd.png",
+            "DisplayCharacters", "1", "EndLoop",
+            "StopBGM",
+            "Speaks",
+            "...",
+            "JumpToScene", "Choice"
+        ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "ChangeBG", "InnRoomLewd.png",
+                "SetChoice", "1", "Choice",
+                "DisplayCharacters", "1", "EndLoop",
+                "Menu", "MaxMenuSlots", "6",
+                    "She traps you into her Chest",
+                    "She takes you into her Chest after Sex",
+                    "She takes you into her Chest after Anal",
+                    "She takes you into her Chest after Making Out",
+                    "Get teased too much",
+                        "FinalOption", "Go home and rethink your life choices.",
+                    "Start the Encounter in the capital",
+                    "Select a Scene",   
+                    "Respond to what just happened",
+                    "HideOptionOnRequirementFail","InverseRequirement", "InverseRequirement", "RequiresPerk", "Hex of Affection", "InverseRequirement", "RequiresPerk", "Hex of Passion", "InverseRequirement", "RequiresPerk", "Hex of Obsession", "EventJump", "Gallery_Silva", "ThenJumpToScene", "Toggle0", "Toggle Perk0",
+                    "HideOptionOnRequirementFail","RequiresPerk", "Hex of Affection", "EventJump", "Gallery_Silva", "ThenJumpToScene", "Toggle1", "Toggle Perk1",
+                    "HideOptionOnRequirementFail","RequiresPerk", "Hex of Passion", "EventJump", "Gallery_Silva", "ThenJumpToScene", "Toggle2", "Toggle Perk2",
+                    "HideOptionOnRequirementFail","RequiresPerk", "Hex of Obsession", "EventJump", "Gallery_Silva", "ThenJumpToScene", "Toggle3", "Toggle Perk3",
+                    "Remove Perk",
+                "EndLoop"
+            ]
+        },{
+            "NameOfScene": "Choice2",
+            "theScene": [
+                "ChangeBG", "InnRoomLewd.png",
+                "SetChoice", "1", "Choice2",
+                "DisplayCharacters", "1", "EndLoop",
+                "Menu", "MaxMenuSlots", "6",
+                    "Start the Encounter in the capital",
+                    "Select a Scene",   
+                    "Respond to what just happened",
+                    "HideOptionOnRequirementFail","InverseRequirement", "InverseRequirement", "RequiresPerk", "Hex of Affection", "InverseRequirement", "RequiresPerk", "Hex of Passion", "InverseRequirement", "RequiresPerk", "Hex of Obsession", "EventJump", "Gallery_Silva", "ThenJumpToScene", "Toggle0", "Toggle Perk0",
+                    "HideOptionOnRequirementFail","RequiresPerk", "Hex of Affection", "EventJump", "Gallery_Silva", "ThenJumpToScene", "Toggle1", "Toggle Perk",
+                    "HideOptionOnRequirementFail","RequiresPerk", "Hex of Passion", "EventJump", "Gallery_Silva", "ThenJumpToScene", "Toggle2", "Toggle Perk",
+                    "HideOptionOnRequirementFail","RequiresPerk", "Hex of Obsession", "EventJump", "Gallery_Silva", "ThenJumpToScene", "Toggle3", "Toggle Perk",
+                    "Remove Perk",
+                        "FinalOption", "Go home and rethink your life choices.",
+                    "She traps you into her Chest",
+                    "She takes you into her Chest after Sex",
+                    "She takes you into her Chest after Anal",
+                    "She takes you into her Chest after Making Out",
+                    "Get teased too much",
+                "EndLoop"
+            ]
+        },{
+            "NameOfScene": "Start the Encounter in the capital",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Midnight Invitation", "EventGogo",
+                "JumpToScene", "Choice2"
+            ]
+        },{
+            "NameOfScene": "Select a Scene",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Midnight Invitation", "PickYourPoison",
+                "JumpToScene", "Choice2"
+            ]
+        },{
+            "NameOfScene": "Respond to what just happened",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Midnight Invitation", "PostObsessionInital",
+                "JumpToScene", "Choice2"
+            ]
+        },
+        {
+            "NameOfScene": "Toggle0",
+            "theScene": [
+                "GivePerk", "Hex of Affection",
+                "JumpToScene", "Choice2"
+            ]
+        },{
+            "NameOfScene": "Toggle1",
+            "theScene": [
+                "RemovePerkQuietly", "Hex of Affection",
+                "GivePerk", "Hex of Passion",
+                "JumpToScene", "Choice2"
+            ]
+        },{
+            "NameOfScene": "Toggle2",
+            "theScene": [
+                "RemovePerkQuietly", "Hex of Passion",
+                "GivePerk", "Hex of Obsession",
+                "JumpToScene", "Choice2"
+            ]
+        },{
+            "NameOfScene": "Toggle3",
+            "theScene": [
+                "RemovePerk", "Hex of Obsession",
+                "JumpToScene", "Choice2"
+            ]
+        },{
+            "NameOfScene": "Remove Perk",
+            "theScene": [
+                "RemovePerkQuietly", "Hex of Affection",
+                "RemovePerkQuietly", "Hex of Passion",
+                "RemovePerkQuietly", "Hex of Obsession",
+                "JumpToScene", "Choice2"
+            ]
+        },
+        {
+            "NameOfScene": "She traps you into her Chest",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Mimic",
+                        "ApplyStance", "Entrapping", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "She takes you into her Chest after Sex",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Mimic",
+                        "ApplyStance", "Sex", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "She takes you into her Chest after Anal",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Mimic",
+                        "ApplyStance", "Anal", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "She takes you into her Chest after Making Out",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Mimic",
+                        "ApplyStance", "Making Out", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Get teased too much",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Mimic",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that a horny Silva just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+            {
+                "NameOfScene": "Return",
+                "theScene": [
+                    "IfChoice", "1", "Choice", "Choice",
+                    "Error: Gallery/Events/Named NPCs/Gallery_Silva: Event \"Return\" had no matches"
+                ]
+            },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Named NPCs/Gallery_Silva: Jumped to last function"
+            ]
+        }
+    ]
+}

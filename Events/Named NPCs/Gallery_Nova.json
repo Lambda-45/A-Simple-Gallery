@@ -1,0 +1,66 @@
+{
+    "name": "Gallery_Nova",
+    "Speakers": [
+        {
+            "name": "Nova",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+            "You Enter the room, a flare of power as you close the door behind you lets you know Nova will arrive.",
+            "ChangeBG", "Caverns.png",
+            "DisplayCharacters", "1", "EndLoop",
+            "StopBGM",
+            "Speaks",
+                "...",
+            "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+            "GivePerkQuietly", "Gallery_Jumper",
+            "GivePerkQuietly", "Gallery_Skipper",
+            "ChangeBG", "Caverns.png",
+            "DisplayCharacters", "1", "EndLoop",
+            "Menu", "MaxMenuSlots", "5",
+                "1St Visit",
+                "EventJump", "Lava Hot Spring", "ThenJumpToScene", "Fuck!", "Have sex with her",
+                "EventJump", "Lava Hot Spring", "ThenJumpToScene", "Grope her breasts.", "Grope her breasts",
+                "EventJump", "Lava Hot Spring", "ThenJumpToScene", "Massage.", "Get a massage from her",
+                "EventJump", "Lava Hot Spring", "ThenJumpToScene", "Just relax...", "Relax in the bath with her",
+                "EventJump", "Lava Hot Spring", "ThenJumpToScene", "ChatMenu", "Chat with her",
+                "FinalOption", "Go home and rethink your life choices.",
+            "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "1St Visit",
+            "theScene": [
+                "DisplayCharacters", "EndLoop",
+                "GetEventAndSetProgress", "Lava Hot Spring", "0",
+                "CallEventAndSceneThenReturn", "Lava Hot Spring", "EventStart",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "RemovePerkQuietly", "Gallery_Jumper",
+                "RemovePerkQuietly", "Gallery_Skipper",
+                "You decide that a horny Nova just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Named NPCs/Gallery_Nova: Jumped to last function"
+            ]
+        }
+    ]
+}

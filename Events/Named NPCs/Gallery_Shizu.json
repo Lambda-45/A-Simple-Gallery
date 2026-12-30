@@ -1,0 +1,152 @@
+{
+    "name": "Gallery_Shizu",
+    "Speakers": [
+        {
+            "name": "Shizu",
+            "postName": "",
+            "SpeakerType": "Monster"
+        },{
+            "name": "Kunoichi",
+            "postName": "",
+            "SpeakerType": "Monster"
+        },{
+            "name": "Kunoichi Trainee",
+            "postName": "",
+            "SpeakerType": "Monster"
+        },{
+            "name": "Kunoichi Trainee",
+            "postName": " 1",
+            "SpeakerType": "Monster"
+        },{
+            "name": "Kunoichi Trainee",
+            "postName": " 2",
+            "SpeakerType": "Monster"
+        },{
+            "name": "Kunoichi Trainee",
+            "postName": " 3",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "GetEventAndSetChoice", "Go back to the Gallery", "1", "Shizu",
+                "You Enter the room, a flare of power as you close the door behind you lets you know Shizu will arrive.",
+                "ChangeBG", "templeMainHall.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "StopBGM",
+                "Speaks",
+                "...",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "ChangeBG", "templeMainHall.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "Menu", "MaxMenuSlots", "4",
+                    "EventJump", "Kunoichi's Hallway Dojo", "ThenJumpToScene", "Help 'teach' the Blowjob and Energy Draining Lesson", "Do the Blowjob and Energy Draining Lesson",
+                    "EventJump", "Kunoichi's Hallway Dojo", "ThenJumpToScene", "Help 'teach' the Paizuri Lesson", "Do the Paizuri Lesson",
+                    "EventJump", "Kunoichi's Hallway Dojo", "ThenJumpToScene", "Help 'teach' the Foot Play Lesson", "Do the Foot Play Lesson",
+                    "EventJump", "Kunoichi's Hallway Dojo", "ThenJumpToScene", "Help 'teach' the Sex and Teamwork Lesson", "Do the Sex and Teamwork Lesson",
+
+                    "Draining Sex",
+                    "Paizuri Drain",
+                    "Draining BJ",
+                    "LosesFightFootjob",
+
+                    "Defeat her infront of her students",
+                    "Give a propper demonstration",
+                    "Defeat her in private",
+
+                    "FinalOption", "Go home and rethink your life choices.",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Defeat her infront of her students",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Shizu Defeated", "Fuck her!",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Give a propper demonstration",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Shizu Defeated", "Punishment Training",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Defeat her in private",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Shizu Defeated", "Mountain Victory Post Temple Win",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Draining Sex",
+            "theScene": [
+                "...",
+                "GetEventAndSetChoice", "KunoichiCombatEvents", "3", "AmbushFight",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Shizu",
+                        "ApplyStance", "Sex", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Paizuri Drain",
+            "theScene": [
+                "...",
+                "GetEventAndSetChoice", "KunoichiCombatEvents", "3", "AmbushFight",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Shizu",
+                        "ApplyStance", "Titfuck", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Draining BJ",
+            "theScene": [
+                "...",
+                "GetEventAndSetChoice", "KunoichiCombatEvents", "3", "AmbushFight",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Shizu",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "LosesFightFootjob",
+            "theScene": [
+                "GetEventAndSetChoice", "gallery_event", "1", "Shizu",
+                "GetEventAndSetChoice", "gallery_event", "2", "LosesFightFootjob",
+                "GetEventAndSetChoice", "KunoichiCombatEvents", "3", "AmbushFight",
+                "CombatEncounter",
+                    "gallery_combat",
+                "StartCombat"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that a horny Shizu just isn't doing it for you now that she's here.",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Named NPCs/Gallery_Shizu: Jumped to last function"
+            ]
+        }
+    ]
+}

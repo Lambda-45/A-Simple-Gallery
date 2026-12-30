@@ -1,0 +1,14 @@
+{
+    "name": "Test",
+    "description": "",
+
+    "LevelReq": "0",
+    "PerkReq": [ ""],
+    "StatReq": [ ""],
+    "StatReqAmount": [ "0"],
+
+    "PerkType": [ "EndMessage|f|SetProgress|/|0|n|"],
+    "EffectPower": [ "0"],
+
+    "PlayerCanPurchase": ""
+}

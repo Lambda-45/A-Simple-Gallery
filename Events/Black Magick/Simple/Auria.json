@@ -1,0 +1,185 @@
+{
+    "name": "Golden Mimics",
+    "Addition": "Yes",
+    "EventText": [
+{
+            "NameOfScene": "TalkMenu",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "VisitMenu",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "NaughtyTransactionsMenu",
+            "theScene": [
+                "PrependScene",
+                    "IfHasPerk", "Gallery_Jumper", "Gallery_GoBack"
+            ]
+        },
+        {
+            "NameOfScene": "Get a Gloryhole Titfuck - {s}3000{/s} 2000 Eros",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "6",
+                    "IfHasPerk", "Gallery_Skipper", "5X4"
+            ]
+        },
+        {
+            "NameOfScene": "Kiss - 500 Eros",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "6",
+                    "IfHasPerk", "Gallery_Skipper", "5X1"
+            ]
+        },
+        {
+            "NameOfScene": "More kissing! - 500 Eros",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "6",
+                    "IfHasPerk", "Gallery_Skipper", "5X1"
+            ]
+        },
+        {
+            "NameOfScene": "Handjob - 1000 Eros",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "6",
+                    "IfHasPerk", "Gallery_Skipper", "5X2"
+            ]
+        },
+        {
+            "NameOfScene": "Titfuck - 2500 Eros",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "6",
+                    "IfHasPerk", "Gallery_Skipper", "5X5"
+            ]
+        },
+        {
+            "NameOfScene": "Sex - 5000 Eros",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "6",
+                    "IfHasPerk", "Gallery_Skipper", "5X10"
+            ]
+        },
+        {
+            "NameOfScene": "Puff Puff Massage - 2000 Eros",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "6",
+                    "IfHasPerk", "Gallery_Skipper", "5X4"
+            ]
+        },
+        {
+            "NameOfScene": "Yes... - 500 Eros",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "6",
+                    "IfHasPerk", "Gallery_Skipper", "5X1"
+            ]
+        },
+        {
+            "NameOfScene": "Yes! - 1000 Eros",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "6",
+                    "IfHasPerk", "Gallery_Skipper", "5X2"
+            ]
+        },
+        {
+            "NameOfScene": "More... - 5000 Eros",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "6",
+                    "IfHasPerk", "Gallery_Skipper", "5X10"
+            ]
+        },
+        {
+            "NameOfScene": "More! - 10000 Eros",
+            "theScene": [
+                "PrependScene",
+                    "StoreCurrentEventSpotSkippingLines", "6",
+                    "IfHasPerk", "Gallery_Skipper", "5X20"
+            ]
+        },
+
+
+
+        {
+            "NameOfScene": "5X1",
+            "theScene": [
+                "ChangeEros", "500",
+                "ChangeProgress", "-500",
+                "GoBackToStoredEvent"
+            ]
+        },
+        {
+            "NameOfScene": "5X2",
+            "theScene": [
+                "ChangeEros", "1000",
+                "ChangeProgress", "-1000",
+                "GoBackToStoredEvent"
+            ]
+        },
+        {
+            "NameOfScene": "5X4",
+            "theScene": [
+                "ChangeEros", "2000",
+                "ChangeProgress", "-2000",
+                "GoBackToStoredEvent"
+            ]
+        },
+        {
+            "NameOfScene": "5X5",
+            "theScene": [
+                "ChangeEros", "2500",
+                "ChangeProgress", "-2500",
+                "GoBackToStoredEvent"
+            ]
+        },
+        {
+            "NameOfScene": "5X10",
+            "theScene": [
+                "ChangeEros", "5000",
+                "ChangeProgress", "-5000",
+                "GoBackToStoredEvent"
+            ]
+        },
+        {
+            "NameOfScene": "5X20",
+            "theScene": [
+                "ChangeEros", "10000",
+                "ChangeProgress", "-10000",
+                "GoBackToStoredEvent"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_Progress",
+            "theScene": [
+            "Your current Progress is [ProgressDisplay].\nEach spend Eros increases it by 1.\nEros \"spend\" via the gallery don't count",
+                "JumpToEventThenScene", "Gallery_Auria", "Return"
+            ]
+        },
+        {
+            "NameOfScene": "Gallery_GoBack",
+            "theScene": [
+                "JumpToEventThenScene", "Gallery_Auria", "Return"
+            ]
+        },
+        {
+            "NameOfScene": "_Gallery_Error",
+            "theScene": [
+                "Error: The Event \"Golden Mimics\" jumped to the last scene. Some jump call is faulty, probably a typo. The Event is also being modified by the Gallery Mod.\nYou can find the Addition at Gallery/Events/Black Magick/Simple/Auria"
+            ]
+        }
+    ]
+}

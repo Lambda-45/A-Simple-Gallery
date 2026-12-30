@@ -1,0 +1,13 @@
+{
+    "IDname": "Imp",
+    "Addition": "Yes",
+    "combatDialogue": [
+        {
+            "lineTrigger": "StartOfCombat",
+            "move": "",
+            "theText": [
+           "|f|CallCombatEventAndScene|/|Combat_Gallery_Imp|/|Start|/|endloop|n|"
+            ]
+        }
+    ]
+}

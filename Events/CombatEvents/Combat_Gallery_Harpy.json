@@ -1,0 +1,31 @@
+{
+    "name": "Combat_Gallery_Harpy",
+    "Speakers": [
+        {
+            "name": "Harpy",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene":"Start",
+            "theScene": [
+                "IfPlayerHasStance", "Special", "Win"
+            ]
+        },
+        {
+            "NameOfScene":"Win",
+            "theScene":[
+                "ClearStanceFromMonsterAndPlayer", "Special",
+                "DefeatMonster"
+            ]
+        },
+        {
+            "NameOfScene":"EventBroke",
+            "theScene":[
+                "Error: Gallery/Events/CombatEvents/Combat_Gallery_Harpy: Jumped to last function"
+            ]
+        }
+    ]
+}

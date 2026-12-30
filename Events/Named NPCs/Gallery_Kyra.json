@@ -1,0 +1,128 @@
+{
+    "name": "Gallery_Kyra",
+    "Speakers": [
+        {
+            "name": "Kyra",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene": "EventStart",
+            "theScene": [
+                "GetEventAndSetChoice", "Go back to the Gallery", "1", "Kyra",
+                "You Enter the room, a flare of power as you close the door behind you lets you know Kyra will arrive.",
+                "ChangeBG", "forest.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "StopBGM",
+                "Speaks",
+                "...",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Choice",
+            "theScene": [
+                "ChangeBG", "forest.png",
+                "DisplayCharacters", "1", "EndLoop",
+                "Menu", "MaxMenuSlots", "3",
+                    "HideOptionOnRequirementFail", "RequiresItem", "Green Scale", "Sex win",
+                    "HideOptionOnRequirementFail", "RequiresItem", "Green Scale", "Anal win",
+                    "HideOptionOnRequirementFail", "RequiresItem", "Green Scale", "Post Victory",
+                    "HideOptionOnRequirementFail", "RequiresItem", "Green Scale", "Normal loss",
+                    "HideOptionOnRequirementFail", "RequiresItem", "Green Scale", "Normal loss as strangers",
+                    "HideOptionOnRequirementFail", "InverseRequirement", "RequiresItem", "Green Scale", "Normal loss ",
+                    "HideOptionOnRequirementFail", "RequiresItem", "Green Scale", "Sex loss",
+                    "FinalOption", "Go home and rethink your life choices.",
+                "EndLoop"
+            ]
+        },
+        {
+            "NameOfScene": "Sex win",
+            "theScene": [
+                "...",
+                "CombatEncounter",
+                    "Kyra",
+                        "ApplyStance", "Special",
+                        "ApplyStance", "Sex", "Restrainer",
+                "StartCombat",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Anal win",
+            "theScene": [
+                "...",
+                "CombatEncounter",
+                    "Kyra",
+                        "ApplyStance", "Special",
+                        "ApplyStance", "Anal", "Restrainer",
+                "StartCombat",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Post Victory",
+            "theScene": [
+                "CallEventAndSceneThenReturn", "Kyra's Defeated", "TonguejobsexMenu",
+                "JumpToScene", "Choice"
+            ]
+        },
+        {
+            "NameOfScene": "Normal loss",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Kyra",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Normal loss ",
+            "theScene": [
+                "JumpToScene", "Normal loss as strangers"
+            ]
+        },
+        {
+            "NameOfScene": "Normal loss as strangers",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Angry Lizard Girl",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Sex loss",
+            "theScene": [
+                "...",
+                "SetSpirit", "0",
+                "CombatEncounter",
+                    "Kyra",
+                        "ApplyStance", "Sex", "Restrainer",
+                "StartCombat",
+                "GameOver"
+            ]
+        },
+        {
+            "NameOfScene": "Go home and rethink your life choices.",
+            "theScene": [
+                "You decide that Kyra just isn't doing it for you now that she's here.",
+                "ChangeImageLayer", "Expression", "1", "Angry",
+                "Speaks", "HEY!",
+                "JumpToEventThenScene", "Custom Gallery", "EventReturn"
+            ]
+        },
+        {
+            "NameOfScene": "EventBroke",
+            "theScene": [
+                "Error: Gallery/Events/Named NPCs/Gallery_Kyra: Jumped to last function"
+            ]
+        }
+    ]
+}

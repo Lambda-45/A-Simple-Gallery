@@ -1,0 +1,18 @@
+{
+    "name": "A \"Simple\" Gallery",
+    "description": "A simple Gallery mod of generic monstergirls that can be encountered in the wild. Based on FFAHYFT\n-[[The Gallery is next to Amber's shop]-\nThe scope has balooned to non generic Characters. 1.0 will have most of then. Afterwards, compatibillity to other mods will be added.\nFeel free to @ me on discord with requests for Scenes or Mods you'd like to have added",
+    "testedFor": {"major": 28, "minor": 2, "patch": 0},
+    "semVersion": {"major": 0, "minor": 11, "patch": 0},
+    "tags" : [
+        "Gallery",
+        "Vanilla edits",
+        "Contains extra documents for DIY Modding"
+    ],
+    "credits": [
+        "The Mod is based on \"Fantastic Fucks and Here You'll Find Them\", made by \"Forgotten\" in 2020.\n It inspired me to make my Gallery Mod about generic scenes first and later expand onto the Scenes I originally wanted to do.\nSince 2020, changes to the game alowed a lot of improvements while also having \"newly\" added CGs",
+        ""
+    ],
+    "authors": [
+        "Lambda"
+    ]
+}

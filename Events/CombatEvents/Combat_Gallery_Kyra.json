@@ -1,0 +1,31 @@
+{
+    "name": "Combat_Gallery_Kyra",
+    "Speakers": [
+        {
+            "name": "Kyra",
+            "postName": "",
+            "SpeakerType": "Monster"
+        }
+    ],
+    "EventText": [
+        {
+            "NameOfScene":"Start",
+            "theScene": [
+                "IfPlayerHasStance", "Special", "Win"
+            ]
+        },
+        {
+            "NameOfScene":"Win",
+            "theScene":[
+                "ClearStanceFromMonsterAndPlayer", "Special",
+                "DefeatMonster"
+            ]
+        },
+        {
+            "NameOfScene":"EventBroke",
+            "theScene":[
+                "Error: Gallery/Events/CombatEvents/Combat_Gallery_Kyra: Jumped to last function"
+            ]
+        }
+    ]
+}
